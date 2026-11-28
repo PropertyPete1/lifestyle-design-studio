@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T22:25:11Z",
+  "generated_at": "2026-11-28T21:27:41Z",
   "window_days": 30,
   "source": "metricool",
   "platforms": {
@@ -9,36 +9,42 @@
         "lifestyledesignrealtyaustintx",
         "propertypete01"
       ],
-      "posts_recorded": 404,
+      "posts_recorded": 405,
       "daily": [
+        {
+          "date": "2026-11-27",
+          "posts": 2,
+          "views": 327,
+          "views_from_posts": 2
+        },
         {
           "date": "2026-11-26",
           "posts": 2,
-          "views": 102,
+          "views": 146,
           "views_from_posts": 2
         },
         {
           "date": "2026-11-25",
           "posts": 2,
-          "views": 626,
+          "views": 634,
           "views_from_posts": 2
         },
         {
           "date": "2026-11-24",
           "posts": 2,
-          "views": 276,
+          "views": 279,
           "views_from_posts": 2
         },
         {
           "date": "2026-11-23",
           "posts": 2,
-          "views": 366,
+          "views": 374,
           "views_from_posts": 2
         },
         {
           "date": "2026-11-22",
           "posts": 2,
-          "views": 313,
+          "views": 319,
           "views_from_posts": 2
         },
         {
@@ -56,7 +62,7 @@
         {
           "date": "2026-11-18",
           "posts": 2,
-          "views": 273,
+          "views": 274,
           "views_from_posts": 2
         },
         {
@@ -122,7 +128,7 @@
         {
           "date": "2026-11-07",
           "posts": 2,
-          "views": 1661,
+          "views": 1663,
           "views_from_posts": 2
         },
         {
@@ -831,111 +837,117 @@
       "posts_recorded": 176,
       "daily": [
         {
+          "date": "2026-11-27",
+          "posts": 1,
+          "views": 429,
+          "views_from_posts": 1
+        },
+        {
           "date": "2026-11-26",
           "posts": 3,
-          "views": 898,
+          "views": 988,
           "views_from_posts": 3
         },
         {
           "date": "2026-11-25",
           "posts": 2,
-          "views": 686,
+          "views": 713,
           "views_from_posts": 2
         },
         {
           "date": "2026-11-24",
           "posts": 2,
-          "views": 616,
+          "views": 627,
           "views_from_posts": 2
         },
         {
           "date": "2026-11-23",
           "posts": 2,
-          "views": 508,
+          "views": 513,
           "views_from_posts": 2
         },
         {
           "date": "2026-11-22",
           "posts": 1,
-          "views": 201,
+          "views": 203,
           "views_from_posts": 1
         },
         {
           "date": "2026-11-21",
           "posts": 1,
-          "views": 187,
+          "views": 190,
           "views_from_posts": 1
         },
         {
           "date": "2026-11-20",
           "posts": 3,
-          "views": 772,
+          "views": 779,
           "views_from_posts": 3
         },
         {
           "date": "2026-11-19",
           "posts": 2,
-          "views": 471,
+          "views": 475,
           "views_from_posts": 2
         },
         {
           "date": "2026-11-18",
           "posts": 3,
-          "views": 1475,
+          "views": 1484,
           "views_from_posts": 3
         },
         {
           "date": "2026-11-17",
           "posts": 4,
-          "views": 964,
+          "views": 967,
           "views_from_posts": 4
         },
         {
           "date": "2026-11-16",
           "posts": 3,
-          "views": 450,
+          "views": 452,
           "views_from_posts": 3
         },
         {
           "date": "2026-11-15",
           "posts": 3,
-          "views": 458,
+          "views": 460,
           "views_from_posts": 3
         },
         {
           "date": "2026-11-14",
           "posts": 3,
-          "views": 1588,
+          "views": 1591,
           "views_from_posts": 3
         },
         {
           "date": "2026-11-13",
           "posts": 1,
-          "views": 446,
+          "views": 447,
           "views_from_posts": 1
         },
         {
           "date": "2026-11-12",
           "posts": 2,
-          "views": 1696,
+          "views": 1759,
           "views_from_posts": 2
         },
         {
           "date": "2026-11-11",
           "posts": 2,
-          "views": 283,
+          "views": 285,
           "views_from_posts": 2
         },
         {
           "date": "2026-11-10",
           "posts": 2,
-          "views": 660,
+          "views": 661,
           "views_from_posts": 2
         },
         {
           "date": "2026-11-09",
           "posts": 2,
-          "views": 3715,
+          "views": 3814,
           "views_from_posts": 2
         },
         {
@@ -947,7 +959,7 @@
         {
           "date": "2026-11-07",
           "posts": 2,
-          "views": 3022,
+          "views": 3082,
           "views_from_posts": 2
         },
         {
@@ -959,7 +971,7 @@
         {
           "date": "2026-11-05",
           "posts": 2,
-          "views": 156,
+          "views": 158,
           "views_from_posts": 2
         },
         {
@@ -977,7 +989,7 @@
         {
           "date": "2026-11-02",
           "posts": 3,
-          "views": 1284,
+          "views": 1285,
           "views_from_posts": 3
         },
         {
@@ -989,13 +1001,13 @@
         {
           "date": "2026-10-31",
           "posts": 3,
-          "views": 4051,
+          "views": 4115,
           "views_from_posts": 3
         },
         {
           "date": "2026-10-30",
           "posts": 2,
-          "views": 1443,
+          "views": 1445,
           "views_from_posts": 2
         },
         {
@@ -1628,7 +1640,7 @@
       "accounts": [
         "lifestyledesignrealtytexas"
       ],
-      "posts_recorded": 170,
+      "posts_recorded": 169,
       "daily": [
         {
           "date": "2026-11-25",
@@ -2477,11 +2489,73 @@
           "views_from_posts": 1
         }
       ],
-      "unclassified_rows": 106,
+      "unclassified_rows": 103,
       "unclassified_note": "rows returned by /v2/analytics/posts/youtube carrying no videoType; format unknown, so excluded from the Shorts series rather than assumed"
     }
   },
   "recent_posts": [
+    {
+      "platform": "tiktok",
+      "account": "lifestyledesignrealtytexas",
+      "post_id": "7713010933324467470",
+      "published": "2026-11-28T00:22:02Z",
+      "slug": "Half acre lots AND a 3 car garage in San Antonio? Yeah, these still exist. 🏡 Out in Far East San Antonio. Quiet street…",
+      "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7713010933324467470",
+      "metrics": {
+        "views": 429,
+        "likes": 11,
+        "comments": 9,
+        "shares": 8,
+        "engagement_rate": 6.526806526806527,
+        "duration_seconds": 19
+      }
+    },
+    {
+      "platform": "instagram",
+      "account": "lifestyledesignrealtyaustintx",
+      "kind": "reel",
+      "post_id": "18132580202477471",
+      "published": "2026-11-27T17:16:24Z",
+      "slug": "would you believe this is brand new construction with 6 weeks free rent in Leander?",
+      "url": "https://www.instagram.com/reel/DgQMJ8SN4XX/",
+      "metrics": {
+        "views": 192,
+        "reach": 173,
+        "impressions": 192,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saves": 1,
+        "interactions": 3,
+        "engagement_rate": 1.7341040462427746,
+        "avg_watch_seconds": 4.856,
+        "duration_seconds": 20,
+        "skip_rate": 70
+      }
+    },
+    {
+      "platform": "instagram",
+      "account": "propertypete01",
+      "kind": "reel",
+      "post_id": "18004393803010543",
+      "published": "2026-11-27T17:16:19Z",
+      "slug": "would you believe this is brand new construction with 6 weeks free rent in Leander?",
+      "url": "https://www.instagram.com/reel/DgQMPZHJyPu/",
+      "metrics": {
+        "views": 135,
+        "reach": 114,
+        "impressions": 135,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "interactions": 0,
+        "engagement_rate": 0,
+        "avg_watch_seconds": 16.681,
+        "duration_seconds": 20,
+        "skip_rate": 81
+      }
+    },
     {
       "platform": "tiktok",
       "account": "lifestyledesignrealtytexas",
@@ -2490,11 +2564,11 @@
       "slug": "Came for the stuffing. Stayed for the unsolicited real estate advice. 🦃😂 There’s always ONE uncle who “knows” exactly…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7712650222907755790",
       "metrics": {
-        "views": 167,
-        "likes": 2,
+        "views": 199,
+        "likes": 3,
         "comments": 0,
         "shares": 0,
-        "engagement_rate": 1.1976047904191616,
+        "engagement_rate": 1.5075376884422111,
         "duration_seconds": 23
       }
     },
@@ -2506,11 +2580,11 @@
       "slug": "Comment 430K and I’ll DM you the incentive sheet and a payment quote 📩 Follow so it goes through! This is not a starti…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7712627019791584526",
       "metrics": {
-        "views": 389,
-        "likes": 16,
-        "comments": 1,
-        "shares": 2,
-        "engagement_rate": 4.884318766066838,
+        "views": 438,
+        "likes": 20,
+        "comments": 3,
+        "shares": 4,
+        "engagement_rate": 6.164383561643835,
         "duration_seconds": 30
       }
     },
@@ -2522,11 +2596,11 @@
       "slug": "Send this to somebody you need to catch up with immediately 👀 Phones face down. Do Not Disturb on. Nobody leaves this…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7712583440394177806",
       "metrics": {
-        "views": 342,
+        "views": 351,
         "likes": 9,
         "comments": 0,
         "shares": 0,
-        "engagement_rate": 2.6315789473684212,
+        "engagement_rate": 2.5641025641025643,
         "duration_seconds": 10
       }
     },
@@ -2539,18 +2613,18 @@
       "slug": "Brand new construction just hit the market in San Antonio and these homes are moving fast.",
       "url": "https://www.instagram.com/reel/DgNhE94zsoJ/",
       "metrics": {
-        "views": 87,
-        "reach": 73,
-        "impressions": 87,
-        "likes": 0,
+        "views": 119,
+        "reach": 102,
+        "impressions": 119,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "interactions": 0,
-        "engagement_rate": 0,
-        "avg_watch_seconds": 4.805,
+        "interactions": 1,
+        "engagement_rate": 0.9803921568627451,
+        "avg_watch_seconds": 5.106,
         "duration_seconds": 34,
-        "skip_rate": 80
+        "skip_rate": 74.3
       }
     },
     {
@@ -2562,18 +2636,18 @@
       "slug": "Brand new construction just hit the market in San Antonio and these homes are moving fast.",
       "url": "https://www.instagram.com/reel/DgNhFthgkkJ/",
       "metrics": {
-        "views": 15,
-        "reach": 13,
-        "impressions": 15,
+        "views": 27,
+        "reach": 22,
+        "impressions": 27,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "interactions": 0,
         "engagement_rate": 0,
-        "avg_watch_seconds": 3.627,
+        "avg_watch_seconds": 7.422,
         "duration_seconds": 34,
-        "skip_rate": 71.4
+        "skip_rate": 52
       }
     },
     {
@@ -2601,11 +2675,11 @@
       "slug": "You can set a whole Thanksgiving table, and somehow everybody still ends up in the kitchen standing around the queso. \ud83d…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7712303183212612878",
       "metrics": {
-        "views": 330,
+        "views": 348,
         "likes": 18,
         "comments": 0,
-        "shares": 0,
-        "engagement_rate": 5.454545454545454,
+        "shares": 1,
+        "engagement_rate": 5.459770114942529,
         "duration_seconds": 18
       }
     },
@@ -2618,18 +2692,18 @@
       "slug": "POV: you just walked into your first brand new home and everything is exactly how you imagined it.",
       "url": "https://www.instagram.com/reel/DgL5vZ5xw8t/",
       "metrics": {
-        "views": 448,
-        "reach": 350,
-        "impressions": 448,
+        "views": 454,
+        "reach": 355,
+        "impressions": 454,
         "likes": 20,
         "comments": 0,
         "shares": 2,
         "saves": 4,
         "interactions": 26,
-        "engagement_rate": 7.428571428571429,
-        "avg_watch_seconds": 7.816,
+        "engagement_rate": 7.323943661971831,
+        "avg_watch_seconds": 7.758,
         "duration_seconds": 18,
-        "skip_rate": 55.2
+        "skip_rate": 55.1
       }
     },
     {
@@ -2641,18 +2715,18 @@
       "slug": "POV: you just walked into your first brand new home and everything is exactly how you imagined it.",
       "url": "https://www.instagram.com/reel/DgL50joAJjt/",
       "metrics": {
-        "views": 178,
-        "reach": 141,
-        "impressions": 178,
+        "views": 180,
+        "reach": 142,
+        "impressions": 180,
         "likes": 1,
         "comments": 0,
         "shares": 2,
         "saves": 1,
         "interactions": 4,
-        "engagement_rate": 2.8368794326241136,
-        "avg_watch_seconds": 6.536,
+        "engagement_rate": 2.816901408450704,
+        "avg_watch_seconds": 6.535,
         "duration_seconds": 18,
-        "skip_rate": 60.3
+        "skip_rate": 60.1
       }
     },
     {
@@ -2680,11 +2754,11 @@
       "slug": "When I tour a house in Texas, I want to see the August electric bill and where the Christmas bins are gonna go. The kit…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7712264511847140621",
       "metrics": {
-        "views": 356,
-        "likes": 9,
+        "views": 365,
+        "likes": 10,
         "comments": 0,
         "shares": 1,
-        "engagement_rate": 2.808988764044944,
+        "engagement_rate": 3.0136986301369864,
         "duration_seconds": 27
       }
     },
@@ -2713,11 +2787,11 @@
       "slug": "I walked into this San Marcos home and looked straight up. Those dark beams run the length of the living room, and some…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7711894685316402462",
       "metrics": {
-        "views": 426,
+        "views": 432,
         "likes": 7,
         "comments": 3,
         "shares": 4,
-        "engagement_rate": 3.2863849765258215,
+        "engagement_rate": 3.240740740740741,
         "duration_seconds": 29
       }
     },
@@ -2746,11 +2820,11 @@
       "slug": "I open the veggie drawer on a house tour. Sounds weird until you move in and realize the fridge door hits the wall befo…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7711884896695749902",
       "metrics": {
-        "views": 190,
+        "views": 195,
         "likes": 3,
         "comments": 0,
         "shares": 0,
-        "engagement_rate": 1.5789473684210527,
+        "engagement_rate": 1.5384615384615385,
         "duration_seconds": 17
       }
     },
@@ -2763,18 +2837,18 @@
       "slug": "$470,000 for brand new construction in North Austin that's already turning heads.",
       "url": "https://www.instagram.com/reel/DgId8o0DdCe/",
       "metrics": {
-        "views": 125,
+        "views": 127,
         "reach": 106,
-        "impressions": 125,
+        "impressions": 127,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "interactions": 0,
         "engagement_rate": 0,
-        "avg_watch_seconds": 5.343,
+        "avg_watch_seconds": 5.327,
         "duration_seconds": 25,
-        "skip_rate": 72.5
+        "skip_rate": 71.2
       }
     },
     {
@@ -2786,18 +2860,18 @@
       "slug": "$470,000 for brand new construction in North Austin that's already turning heads.",
       "url": "https://www.instagram.com/reel/DgIdzy4ADcA/",
       "metrics": {
-        "views": 151,
+        "views": 152,
         "reach": 120,
-        "impressions": 151,
+        "impressions": 152,
         "likes": 2,
         "comments": 0,
         "shares": 1,
         "saves": 1,
         "interactions": 4,
         "engagement_rate": 3.3333333333333335,
-        "avg_watch_seconds": 5.195,
+        "avg_watch_seconds": 5.273,
         "duration_seconds": 25,
-        "skip_rate": 72.8
+        "skip_rate": 72.2
       }
     },
     {
@@ -2825,11 +2899,11 @@
       "slug": "Both houses were $310K. Our buyer liked the corporate-owned one a little better. By day 10, Steven was still trying to…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7711565028817702158",
       "metrics": {
-        "views": 123,
+        "views": 125,
         "likes": 1,
         "comments": 0,
         "shares": 0,
-        "engagement_rate": 0.8130081300813008,
+        "engagement_rate": 0.8,
         "duration_seconds": 43
       }
     },
@@ -2858,11 +2932,11 @@
       "slug": "A brand-new home in the San Antonio area starting at $326,990 🏡👀 Here’s what the starting floor plan gets you 👇 * 🛏…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7711546997655768350",
       "metrics": {
-        "views": 385,
+        "views": 388,
         "likes": 16,
         "comments": 0,
         "shares": 1,
-        "engagement_rate": 4.415584415584416,
+        "engagement_rate": 4.381443298969073,
         "duration_seconds": 16
       }
     },
@@ -2875,18 +2949,18 @@
       "slug": "I've never seen finishes like this at $339,990 in San Antonio new construction.",
       "url": "https://www.instagram.com/reel/DgFyArVARuc/",
       "metrics": {
-        "views": 122,
+        "views": 126,
         "reach": 107,
-        "impressions": 122,
+        "impressions": 126,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "interactions": 0,
         "engagement_rate": 0,
-        "avg_watch_seconds": 4.295,
+        "avg_watch_seconds": 4.647,
         "duration_seconds": 16,
-        "skip_rate": 69.9
+        "skip_rate": 68.7
       }
     },
     {
@@ -2898,18 +2972,18 @@
       "slug": "I've never seen finishes like this at $339,990 in San Antonio new construction.",
       "url": "https://www.instagram.com/reel/DgFx5_DDjVc/",
       "metrics": {
-        "views": 244,
+        "views": 248,
         "reach": 196,
-        "impressions": 244,
+        "impressions": 248,
         "likes": 4,
         "comments": 0,
         "shares": 1,
         "saves": 1,
         "interactions": 6,
         "engagement_rate": 3.061224489795918,
-        "avg_watch_seconds": 5.779,
+        "avg_watch_seconds": 5.926,
         "duration_seconds": 16,
-        "skip_rate": 68.1
+        "skip_rate": 67.5
       }
     },
     {
@@ -2937,11 +3011,11 @@
       "slug": "It’s easy to show up when you’re getting the keys. It’s harder to show up on a random Tuesday when you’ve been working…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7711141734796791054",
       "metrics": {
-        "views": 201,
+        "views": 203,
         "likes": 7,
         "comments": 0,
         "shares": 0,
-        "engagement_rate": 3.482587064676617,
+        "engagement_rate": 3.4482758620689653,
         "duration_seconds": 13
       }
     },
@@ -2954,18 +3028,18 @@
       "slug": "brand new homes starting around $295K and the monthly payment actually makes sense 🔥",
       "url": "https://www.instagram.com/reel/DgD7FwJjBIB/",
       "metrics": {
-        "views": 165,
+        "views": 169,
         "reach": 130,
-        "impressions": 165,
+        "impressions": 169,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "interactions": 0,
         "engagement_rate": 0,
-        "avg_watch_seconds": 4.204,
+        "avg_watch_seconds": 4.481,
         "duration_seconds": 13,
-        "skip_rate": 65.7
+        "skip_rate": 65.2
       }
     },
     {
@@ -2977,18 +3051,18 @@
       "slug": "brand new homes starting around $295K and the monthly payment actually makes sense 🔥",
       "url": "https://www.instagram.com/reel/DgD7FnVEgi_/",
       "metrics": {
-        "views": 148,
-        "reach": 116,
-        "impressions": 148,
+        "views": 150,
+        "reach": 117,
+        "impressions": 150,
         "likes": 2,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "interactions": 2,
-        "engagement_rate": 1.7241379310344827,
-        "avg_watch_seconds": 5.246,
+        "engagement_rate": 1.7094017094017093,
+        "avg_watch_seconds": 5.209,
         "duration_seconds": 13,
-        "skip_rate": 65.6
+        "skip_rate": 65.4
       }
     },
     {
@@ -3016,11 +3090,11 @@
       "slug": "Austin home prices dropped 7%… sort of. 🎤 If we’re touring homes this weekend, the number I want you to remember is 92…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7710864231389744398",
       "metrics": {
-        "views": 187,
+        "views": 190,
         "likes": 3,
         "comments": 0,
         "shares": 0,
-        "engagement_rate": 1.6042780748663101,
+        "engagement_rate": 1.5789473684210527,
         "duration_seconds": 21
       }
     },
@@ -3095,11 +3169,11 @@
       "slug": "📍 Far West San Antonio | New homes starting in the $350k 🏡 The kitchen might get you here for the tour. The Junior Ol…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7710417708260609311",
       "metrics": {
-        "views": 236,
+        "views": 239,
         "likes": 6,
         "comments": 0,
         "shares": 0,
-        "engagement_rate": 2.542372881355932,
+        "engagement_rate": 2.510460251046025,
         "duration_seconds": 14
       }
     },
@@ -3128,11 +3202,11 @@
       "slug": "Would you believe brand new construction in San Antonio starts at $369,990? New construction like this doesn’t sit long…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7710411626704325901",
       "metrics": {
-        "views": 355,
+        "views": 357,
         "likes": 17,
         "comments": 0,
         "shares": 0,
-        "engagement_rate": 4.788732394366197,
+        "engagement_rate": 4.761904761904762,
         "duration_seconds": 14
       }
     },
@@ -3161,11 +3235,11 @@
       "slug": "That patio you fell in love with at 10 a.m.? Go stand on it at 5. ☀️ The kitchen is easy to love in one showing. It tak…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7710396622458359053",
       "metrics": {
-        "views": 181,
+        "views": 183,
         "likes": 3,
         "comments": 0,
         "shares": 0,
-        "engagement_rate": 1.6574585635359116,
+        "engagement_rate": 1.639344262295082,
         "duration_seconds": 32
       }
     },
@@ -3240,11 +3314,11 @@
       "slug": "You spend 30 years paying off your house. The mortgage balance finally says $0. Then the Tax Snatcher swings in like, “…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7710113058462371085",
       "metrics": {
-        "views": 191,
+        "views": 194,
         "likes": 5,
         "comments": 0,
         "shares": 0,
-        "engagement_rate": 2.6178010471204187,
+        "engagement_rate": 2.577319587628866,
         "duration_seconds": 17
       }
     },
@@ -3273,11 +3347,11 @@
       "slug": "Saturday morning on the far west side of San Antonio… are you grabbing a pickleball paddle, a pool towel, or the dog’s…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7710072367074118925",
       "metrics": {
-        "views": 280,
+        "views": 281,
         "likes": 9,
         "comments": 0,
         "shares": 5,
-        "engagement_rate": 5,
+        "engagement_rate": 4.98220640569395,
         "duration_seconds": 15
       }
     },
@@ -3306,11 +3380,11 @@
       "slug": "A park runs right through this Cibolo neighborhood… are you grabbing the dog’s leash or heading straight to the pool? \ud83d…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7709670924122918157",
       "metrics": {
-        "views": 638,
+        "views": 641,
         "likes": 20,
         "comments": 0,
         "shares": 2,
-        "engagement_rate": 3.4482758620689653,
+        "engagement_rate": 3.43213728549142,
         "duration_seconds": 10
       }
     },
@@ -3322,11 +3396,11 @@
       "slug": "Comment HOME and I’ll help you narrow down your options to a few areas that fit your budget and commute. 📍 If you’re P…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7709667626221407501",
       "metrics": {
-        "views": 452,
+        "views": 454,
         "likes": 3,
         "comments": 1,
         "shares": 1,
-        "engagement_rate": 1.1061946902654867,
+        "engagement_rate": 1.1013215859030836,
         "duration_seconds": 0
       }
     },
@@ -3355,11 +3429,11 @@
       "slug": "PCSing to San Antonio? 🇺🇸 Comment HOME before you book your first tour. We’ll go over your base, your budget, and how…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7709663830233615647",
       "metrics": {
-        "views": 385,
-        "likes": 6,
+        "views": 389,
+        "likes": 7,
         "comments": 2,
         "shares": 0,
-        "engagement_rate": 2.0779220779220777,
+        "engagement_rate": 2.3136246786632393,
         "duration_seconds": 16
       }
     },
@@ -3395,18 +3469,18 @@
       "slug": "Would you believe this is brand new construction in Kyle?",
       "url": "https://www.instagram.com/reel/Df5BJmTjHif/",
       "metrics": {
-        "views": 126,
-        "reach": 98,
-        "impressions": 126,
+        "views": 127,
+        "reach": 99,
+        "impressions": 127,
         "likes": 4,
         "comments": 0,
         "shares": 0,
         "saves": 1,
         "interactions": 5,
-        "engagement_rate": 5.1020408163265305,
-        "avg_watch_seconds": 4.361,
+        "engagement_rate": 5.05050505050505,
+        "avg_watch_seconds": 4.337,
         "duration_seconds": 20,
-        "skip_rate": 69.3
+        "skip_rate": 69.6
       }
     },
     {
@@ -3434,11 +3508,11 @@
       "slug": "What does $499,990 get you near San Antonio? 🏡 One new build here has 5 bedrooms and 3,118 square feet. That’s enough…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7709303194731531534",
       "metrics": {
-        "views": 88,
+        "views": 89,
         "likes": 1,
         "comments": 0,
         "shares": 0,
-        "engagement_rate": 1.1363636363636365,
+        "engagement_rate": 1.1235955056179776,
         "duration_seconds": 11
       }
     },
@@ -3450,11 +3524,11 @@
       "slug": "Before you even start looking for a house, DM me “HOME.” I’ll connect you with a lender I trust, and we’ll walk through…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7709300756444204301",
       "metrics": {
-        "views": 449,
+        "views": 450,
         "likes": 2,
         "comments": 0,
         "shares": 0,
-        "engagement_rate": 0.44543429844098,
+        "engagement_rate": 0.4444444444444444,
         "duration_seconds": 0
       }
     },
@@ -3499,7 +3573,7 @@
       "slug": "I make my own schedule.” My clients just haven’t agreed to it yet. 😂 Steven thought we were getting lunch. We were act…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7709201915464158477",
       "metrics": {
-        "views": 71,
+        "views": 72,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -3640,11 +3714,11 @@
       "slug": "New construction for $399,990 👀🏡 An open kitchen, space to gather, and a community with more to enjoy beyond your fro…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7708939007526292750",
       "metrics": {
-        "views": 208,
+        "views": 209,
         "likes": 3,
         "comments": 0,
         "shares": 0,
-        "engagement_rate": 1.4423076923076923,
+        "engagement_rate": 1.4354066985645932,
         "duration_seconds": 19
       }
     },
@@ -3689,7 +3763,7 @@
       "slug": "Need more space in Texas? Comment HOME and our team will help you find it. #veteran #military #home #realestate",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7708926169248271630",
       "metrics": {
-        "views": 149,
+        "views": 150,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -3721,11 +3795,11 @@
       "slug": "New construction starting at $499,000. 🏡🤍 Open living spaces, room to spread out, and a community with plenty to enjo…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7708559513414028558",
       "metrics": {
-        "views": 162,
+        "views": 163,
         "likes": 0,
         "comments": 1,
         "shares": 0,
-        "engagement_rate": 0.6172839506172839,
+        "engagement_rate": 0.6134969325153374,
         "duration_seconds": 20
       }
     },
@@ -3754,11 +3828,11 @@
       "slug": "You don’t need an audience to make progress. Keep learning. Keep putting in the work. Give yourself room to fail, adjus…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7708548838662950157",
       "metrics": {
-        "views": 152,
+        "views": 153,
         "likes": 6,
         "comments": 0,
         "shares": 0,
-        "engagement_rate": 3.9473684210526314,
+        "engagement_rate": 3.9215686274509802,
         "duration_seconds": 6
       }
     },
@@ -3849,11 +3923,11 @@
       "slug": "Hill Country living just north of San Antonio—with room to spread out. 🌳🏡 If you’ve been looking for a new home with…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7708237508882009358",
       "metrics": {
-        "views": 572,
+        "views": 573,
         "likes": 15,
         "comments": 1,
         "shares": 7,
-        "engagement_rate": 4.020979020979021,
+        "engagement_rate": 4.013961605584642,
         "duration_seconds": 17
       }
     },
@@ -3882,11 +3956,11 @@
       "slug": "Builder upgrades aren’t always worth the money. 👀 “No carpet” sounds great—until you see the builder’s upgrade price.…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7708233835439230221",
       "metrics": {
-        "views": 610,
-        "likes": 3,
+        "views": 611,
+        "likes": 4,
         "comments": 0,
         "shares": 2,
-        "engagement_rate": 0.819672131147541,
+        "engagement_rate": 0.9819967266775778,
         "duration_seconds": 40
       }
     },
@@ -3898,11 +3972,11 @@
       "slug": "New Braunfels tightened its proposed data-center rules. They are not final yet. 🚨 If you live here or you’re consideri…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7708200012127276302",
       "metrics": {
-        "views": 406,
+        "views": 407,
         "likes": 7,
         "comments": 3,
         "shares": 1,
-        "engagement_rate": 2.70935960591133,
+        "engagement_rate": 2.7027027027027026,
         "duration_seconds": 0
       }
     },
@@ -3960,11 +4034,11 @@
       "slug": "1️⃣ Can my agent help before my first visit? Bring your agent into the conversation before you start touring models. 2️…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7707847541060111629",
       "metrics": {
-        "views": 446,
+        "views": 447,
         "likes": 4,
         "comments": 0,
         "shares": 0,
-        "engagement_rate": 0.8968609865470852,
+        "engagement_rate": 0.8948545861297539,
         "duration_seconds": 0
       }
     },
@@ -4022,11 +4096,11 @@
       "slug": "Hill Country living with a pool, pickleball, and room to spread out? 👀🏡 📍 Northwest of San Antonio 💰 Homes starting…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7707441639039438093",
       "metrics": {
-        "views": 1299,
-        "likes": 38,
-        "comments": 1,
-        "shares": 12,
-        "engagement_rate": 3.9260969976905313,
+        "views": 1360,
+        "likes": 39,
+        "comments": 2,
+        "shares": 16,
+        "engagement_rate": 4.1911764705882355,
         "duration_seconds": 18
       }
     },
@@ -4072,11 +4146,11 @@
       "slug": "“Bring your own vision” is doing a LOT of heavy lifting in that listing description. What’s the funniest way you’ve see…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7707413534732209438",
       "metrics": {
-        "views": 397,
+        "views": 399,
         "likes": 3,
         "comments": 0,
         "shares": 1,
-        "engagement_rate": 1.0075566750629723,
+        "engagement_rate": 1.0025062656641603,
         "duration_seconds": 6
       }
     },
@@ -4151,11 +4225,11 @@
       "slug": "Your next chapter, about 30 minutes north of Austin 🏡✨ 📍 North Austin area | Texas 🏡 New construction If you’re cons…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7707110864251292942",
       "metrics": {
-        "views": 115,
+        "views": 117,
         "likes": 2,
         "comments": 0,
         "shares": 0,
-        "engagement_rate": 1.7391304347826086,
+        "engagement_rate": 1.7094017094017093,
         "duration_seconds": 18
       }
     },
@@ -4263,11 +4337,11 @@
       "slug": "📍 Cibolo, Texas | Near San Antonio Imagine pulling into your driveway and calling this place HOME. 😍 Beautiful curb a…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7706704307256610061",
       "metrics": {
-        "views": 505,
+        "views": 506,
         "likes": 7,
         "comments": 2,
         "shares": 2,
-        "engagement_rate": 2.1782178217821784,
+        "engagement_rate": 2.1739130434782608,
         "duration_seconds": 10
       }
     },
@@ -4408,11 +4482,11 @@
       "slug": "🏡 ALL THIS FOR $390,990?! 👀🔥 📍 Cibolo, Texas | Near San Antonio Imagine pulling into your driveway and calling this…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7706344382026239246",
       "metrics": {
-        "views": 3552,
-        "likes": 87,
+        "views": 3651,
+        "likes": 90,
         "comments": 6,
-        "shares": 39,
-        "engagement_rate": 3.7162162162162162,
+        "shares": 40,
+        "engagement_rate": 3.7250068474390576,
         "duration_seconds": 15
       }
     },
@@ -4599,11 +4673,11 @@
       "slug": "Half an acre in San Antonio… what are you doing with all that backyard? 👀🏡 The ceiling beams and open kitchen caught…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7705624048847310093",
       "metrics": {
-        "views": 2354,
-        "likes": 76,
+        "views": 2413,
+        "likes": 80,
         "comments": 10,
         "shares": 25,
-        "engagement_rate": 4.715378079864061,
+        "engagement_rate": 4.765851636966432,
         "duration_seconds": 14
       }
     },
@@ -4632,11 +4706,11 @@
       "slug": "Waiting for 3%? Make sure you’re comparing more than the interest rate. 👀🏡 Mortgage rates have dropped for three stra…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7705595821596691725",
       "metrics": {
-        "views": 668,
+        "views": 669,
         "likes": 4,
         "comments": 4,
         "shares": 1,
-        "engagement_rate": 1.347305389221557,
+        "engagement_rate": 1.345291479820628,
         "duration_seconds": 7
       }
     },
@@ -4649,16 +4723,16 @@
       "slug": "Brand new construction in Fort Worth just hit the market and these move fast.",
       "url": "https://www.instagram.com/reel/DfdJBzskaEu/",
       "metrics": {
-        "views": 1523,
-        "reach": 1312,
-        "impressions": 1523,
+        "views": 1525,
+        "reach": 1314,
+        "impressions": 1525,
         "likes": 66,
         "comments": 3,
         "shares": 11,
         "saves": 7,
         "interactions": 87,
-        "engagement_rate": 6.6310975609756095,
-        "avg_watch_seconds": 7.477,
+        "engagement_rate": 6.621004566210046,
+        "avg_watch_seconds": 7.467,
         "duration_seconds": 32,
         "skip_rate": 66.9
       }
@@ -4856,11 +4930,11 @@
       "slug": "A lower price isn’t always the better deal. 👀🏡 Before you ask for $20,000 off, have your lender compare it with a $20…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7704838942297738509",
       "metrics": {
-        "views": 69,
+        "views": 71,
         "likes": 1,
         "comments": 0,
         "shares": 0,
-        "engagement_rate": 1.4492753623188406,
+        "engagement_rate": 1.408450704225352,
         "duration_seconds": 5
       }
     },
@@ -5257,11 +5331,11 @@
       "slug": "Were Texas homes built better back in the day… or did they just have better porches? 👀 1850 ➡️ 2026. Same view. Very d…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7703740364183719181",
       "metrics": {
-        "views": 447,
+        "views": 448,
         "likes": 14,
         "comments": 0,
         "shares": 2,
-        "engagement_rate": 3.5794183445190155,
+        "engagement_rate": 3.5714285714285716,
         "duration_seconds": 39
       }
     },
@@ -5481,11 +5555,11 @@
       "slug": "Love the house? Wait until you hear about the half-acre homesites. 👀 Room to spread out, a gated entrance, and rolling…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7702951302854151437",
       "metrics": {
-        "views": 3668,
-        "likes": 101,
+        "views": 3732,
+        "likes": 103,
         "comments": 2,
-        "shares": 26,
-        "engagement_rate": 3.5169029443838604,
+        "shares": 27,
+        "engagement_rate": 3.536977491961415,
         "duration_seconds": 17
       }
     },
@@ -5593,11 +5667,11 @@
       "slug": "The house gets your attention. The community deserves a spot on your checklist. 👀 Because you’re buying more than a ki…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7702599686762417422",
       "metrics": {
-        "views": 137,
+        "views": 138,
         "likes": 3,
         "comments": 2,
         "shares": 1,
-        "engagement_rate": 4.37956204379562,
+        "engagement_rate": 4.3478260869565215,
         "duration_seconds": 28
       }
     },
@@ -5626,11 +5700,11 @@
       "slug": "That model home has expensive taste. Your budget deserves the full story. 👀 10 things to know before buying new constr…",
       "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7702588224107023629",
       "metrics": {
-        "views": 1306,
+        "views": 1307,
         "likes": 9,
         "comments": 0,
         "shares": 1,
-        "engagement_rate": 0.7656967840735069,
+        "engagement_rate": 0.7651109410864575,
         "duration_seconds": 6
       }
     },
@@ -5833,12 +5907,12 @@
       "slug": "$474,990 for brand-new construction in West San Antonio 🏡 Homes at this price don’t sit long",
       "url": "https://www.youtube.com/watch?v=9vcDYqEVGo4",
       "metrics": {
-        "views": 292,
-        "likes": 5,
+        "views": 137,
+        "likes": 3,
         "comments": 0,
-        "shares": 4,
-        "watch_minutes": 35.440083333333334,
-        "avg_watch_seconds": 7.282208904109589,
+        "shares": 3,
+        "watch_minutes": 16.547833333333333,
+        "avg_watch_seconds": 7.247226277372262,
         "duration_seconds": 24
       }
     },
@@ -5850,12 +5924,12 @@
       "slug": "SAVE THIS before you start house hunting in Austin 📌",
       "url": "https://www.youtube.com/watch?v=7Gg9CxJrpGk",
       "metrics": {
-        "views": 69,
+        "views": 47,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "watch_minutes": 16.162816666666664,
-        "avg_watch_seconds": 14.054623188405795,
+        "watch_minutes": 12.066366666666667,
+        "avg_watch_seconds": 15.403872340425535,
         "duration_seconds": 65
       }
     },
@@ -5929,12 +6003,12 @@
       "slug": "Just toured a one story hill country home",
       "url": "https://www.youtube.com/watch?v=Ho-dWpIgRq8",
       "metrics": {
-        "views": 175,
-        "likes": 5,
-        "comments": 1,
+        "views": 76,
+        "likes": 2,
+        "comments": 0,
         "shares": 1,
-        "watch_minutes": 24.65835,
-        "avg_watch_seconds": 8.454291428571429,
+        "watch_minutes": 10.814,
+        "avg_watch_seconds": 8.537368421052632,
         "duration_seconds": 18
       }
     },
@@ -5962,12 +6036,12 @@
       "slug": "If buying a home doesn’t scare you, you’re not ready.",
       "url": "https://www.youtube.com/watch?v=C10sMnH55eA",
       "metrics": {
-        "views": 146,
+        "views": 134,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "watch_minutes": 19.861716666666663,
-        "avg_watch_seconds": 8.162349315068491,
+        "watch_minutes": 15.886783333333334,
+        "avg_watch_seconds": 7.113485074626866,
         "duration_seconds": 31
       }
     },
@@ -5995,12 +6069,12 @@
       "slug": "Still think you can’t afford a brand new home? Keep reading.",
       "url": "https://www.youtube.com/watch?v=XpQgvV7d0jg",
       "metrics": {
-        "views": 125,
-        "likes": 3,
+        "views": 40,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
-        "watch_minutes": 15.75415,
-        "avg_watch_seconds": 7.561991999999999,
+        "watch_minutes": 6.02605,
+        "avg_watch_seconds": 9.039074999999999,
         "duration_seconds": 22
       }
     },
@@ -6120,12 +6194,12 @@
       "slug": "Enjoy your new home!” “Thanks! You too!” “Me too?!” 😅",
       "url": "https://www.youtube.com/watch?v=SCovyEGP_oE",
       "metrics": {
-        "views": 112,
-        "likes": -1,
+        "views": 72,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "watch_minutes": 11.370333333333335,
-        "avg_watch_seconds": 6.091250000000001,
+        "watch_minutes": 7.159883333333332,
+        "avg_watch_seconds": 5.966569444444444,
         "duration_seconds": 12
       }
     },
@@ -6153,12 +6227,12 @@
       "slug": "Send this to whoever keeps saying they can’t afford a new build.",
       "url": "https://www.youtube.com/watch?v=-dEFA5cGETk",
       "metrics": {
-        "views": 19,
+        "views": 14,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "watch_minutes": 2.695,
-        "avg_watch_seconds": 8.510526315789473,
+        "watch_minutes": 1.8307333333333333,
+        "avg_watch_seconds": 7.846,
         "duration_seconds": 15
       }
     },
@@ -6186,12 +6260,12 @@
       "slug": "Brand new homes starting under $250K 👀",
       "url": "https://www.youtube.com/watch?v=SnPoqRM7psM",
       "metrics": {
-        "views": 40,
-        "likes": 1,
+        "views": 36,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "watch_minutes": 5.263233333333334,
-        "avg_watch_seconds": 7.894850000000001,
+        "watch_minutes": 4.95005,
+        "avg_watch_seconds": 8.250083333333333,
         "duration_seconds": 17
       }
     },
@@ -6203,12 +6277,12 @@
       "slug": "Send this to yourself. You’re gonna be in New York soon 🗽",
       "url": "https://www.youtube.com/watch?v=UgGA-TE0SUg",
       "metrics": {
-        "views": 537,
-        "likes": 16,
+        "views": 216,
+        "likes": 4,
         "comments": 0,
-        "shares": 1,
-        "watch_minutes": 117.46365000000003,
-        "avg_watch_seconds": 13.124430167597769,
+        "shares": 0,
+        "watch_minutes": 49.77256666666666,
+        "avg_watch_seconds": 13.825712962962962,
         "duration_seconds": 31
       }
     },
@@ -6220,12 +6294,12 @@
       "slug": "🌟 VETERANS! PCSing soon? big homes for big living with style and flexibility",
       "url": "https://www.youtube.com/watch?v=LLzVjodL1D0",
       "metrics": {
-        "views": 19,
+        "views": 16,
         "likes": 0,
         "comments": 0,
         "shares": 1,
-        "watch_minutes": 3.137316666666667,
-        "avg_watch_seconds": 9.907315789473685,
+        "watch_minutes": 2.5704833333333332,
+        "avg_watch_seconds": 9.639312499999999,
         "duration_seconds": 19
       }
     },
@@ -6283,12 +6357,12 @@
       "slug": "Waiting for 3% rates to come back could cost you more than you think 🏡",
       "url": "https://www.youtube.com/watch?v=QZYkKD5MK3M",
       "metrics": {
-        "views": 10,
+        "views": 8,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "watch_minutes": 0.4311666666666667,
-        "avg_watch_seconds": 2.587,
+        "watch_minutes": 0.34,
+        "avg_watch_seconds": 2.5500000000000003,
         "duration_seconds": 8
       }
     },
@@ -6346,12 +6420,12 @@
       "slug": "Half acre lots AND a 3 car garage in San Antonio? Yeah, these still exist. 🏡",
       "url": "https://www.youtube.com/watch?v=JQA1_k0ue54",
       "metrics": {
-        "views": 17,
+        "views": 14,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "watch_minutes": 1.9959666666666669,
-        "avg_watch_seconds": 7.044588235294118,
+        "watch_minutes": 1.4706333333333335,
+        "avg_watch_seconds": 6.302714285714287,
         "duration_seconds": 18
       }
     },
@@ -6455,12 +6529,12 @@
       "slug": "10 “upgrades” that WEIRDLY lower your home’s value 👀",
       "url": "https://www.youtube.com/watch?v=Y0bjTo9qbxo",
       "metrics": {
-        "views": 19,
+        "views": 18,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "watch_minutes": 1.359666666666667,
-        "avg_watch_seconds": 4.293684210526317,
+        "watch_minutes": 1.3431666666666668,
+        "avg_watch_seconds": 4.477222222222223,
         "duration_seconds": 6
       }
     },
@@ -6488,12 +6562,12 @@
       "slug": "Things nobody tells you about buying a new build 👇",
       "url": "https://www.youtube.com/watch?v=Ij5GAr9JqLk",
       "metrics": {
-        "views": 24,
+        "views": 10,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "watch_minutes": 2.782,
-        "avg_watch_seconds": 6.955,
+        "watch_minutes": 0.3313333333333333,
+        "avg_watch_seconds": 1.988,
         "duration_seconds": 8
       }
     },
@@ -6590,12 +6664,12 @@
       "slug": "Builders want these homes GONE before the end of the year 👀",
       "url": "https://www.youtube.com/watch?v=1P43uC596Wc",
       "metrics": {
-        "views": 15,
+        "views": 14,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "watch_minutes": 1.7684833333333334,
-        "avg_watch_seconds": 7.073933333333334,
+        "watch_minutes": 1.7439833333333334,
+        "avg_watch_seconds": 7.474214285714287,
         "duration_seconds": 27
       }
     },
@@ -6729,12 +6803,12 @@
       "slug": "Agree or disagree?",
       "url": "https://www.youtube.com/watch?v=H85hSdAFmYo",
       "metrics": {
-        "views": 11,
+        "views": 10,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "watch_minutes": 0.37649999999999995,
-        "avg_watch_seconds": 2.0536363636363633,
+        "watch_minutes": 0.3213333333333333,
+        "avg_watch_seconds": 1.928,
         "duration_seconds": 62
       }
     },
@@ -6746,12 +6820,12 @@
       "slug": "Guess how old this cottage is 👀",
       "url": "https://www.youtube.com/watch?v=UMOVmz2zXc0",
       "metrics": {
-        "views": 18,
+        "views": 13,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "watch_minutes": 1.3429666666666666,
-        "avg_watch_seconds": 4.476555555555556,
+        "watch_minutes": 0.7833333333333333,
+        "avg_watch_seconds": 3.6153846153846154,
         "duration_seconds": 25
       }
     },
@@ -6779,12 +6853,12 @@
       "slug": "The inspection found a surprise in the cabinet.",
       "url": "https://www.youtube.com/watch?v=u9CVNyytlQA",
       "metrics": {
-        "views": 36,
+        "views": 35,
         "likes": 1,
         "comments": 0,
         "shares": 0,
-        "watch_minutes": 3.8307166666666665,
-        "avg_watch_seconds": 6.384527777777778,
+        "watch_minutes": 3.8072166666666662,
+        "avg_watch_seconds": 6.526657142857142,
         "duration_seconds": 31
       }
     },
@@ -7335,12 +7409,12 @@
       "slug": "If I was moving to Austin, I’d skip Downtown and look at these neighborhoods instead 👇",
       "url": "https://www.youtube.com/watch?v=UTCaf4B06GU",
       "metrics": {
-        "views": 15,
+        "views": 13,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "watch_minutes": 1.1636666666666666,
-        "avg_watch_seconds": 4.6546666666666665,
+        "watch_minutes": 1.0101666666666667,
+        "avg_watch_seconds": 4.662307692307692,
         "duration_seconds": 7
       }
     },
@@ -12639,12 +12713,12 @@
       "slug": "“I’ll wait until next year when prices come down” 🏡",
       "url": "https://www.youtube.com/watch?v=qW8ukwvjOmM",
       "metrics": {
-        "views": 14,
+        "views": 13,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "watch_minutes": 1.64995,
-        "avg_watch_seconds": 7.071214285714286,
+        "watch_minutes": 1.4308666666666667,
+        "avg_watch_seconds": 6.604,
         "duration_seconds": 15
       }
     },
@@ -17382,62 +17456,6 @@
         "avg_watch_seconds": 4.422,
         "duration_seconds": 18,
         "skip_rate": 68.5
-      }
-    },
-    {
-      "platform": "instagram",
-      "account": "lifestyledesignrealtytexas",
-      "kind": "reel",
-      "post_id": "18620364256053454",
-      "published": "2026-09-08T19:37:20Z",
-      "slug": "the kitchen in this one made me stop mid-tour 😮‍💨",
-      "url": "https://www.instagram.com/reel/DdCc9gkMeSx/",
-      "metrics": {
-        "views": 677,
-        "reach": 534,
-        "impressions": 677,
-        "likes": 21,
-        "comments": 0,
-        "shares": 2,
-        "saves": 4,
-        "interactions": 27,
-        "engagement_rate": 5.056179775280899,
-        "avg_watch_seconds": 7.373,
-        "duration_seconds": 27,
-        "skip_rate": 57.5
-      }
-    },
-    {
-      "platform": "youtube_shorts",
-      "account": "lifestyledesignrealtytexas",
-      "post_id": "yMOkcgrn-Lc",
-      "published": "2026-09-08T19:33:55Z",
-      "slug": "🤖🏡 What if your brokerage could handle the busywork for you?",
-      "url": "https://www.youtube.com/watch?v=yMOkcgrn-Lc",
-      "metrics": {
-        "views": 1,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "watch_minutes": 0.015666666666666666,
-        "avg_watch_seconds": 0.94,
-        "duration_seconds": 31
-      }
-    },
-    {
-      "platform": "tiktok",
-      "account": "lifestyledesignrealtytexas",
-      "post_id": "7683249399564160270",
-      "published": "2026-09-08T19:31:55Z",
-      "slug": "🤖🏡 What if your brokerage could handle the busywork for you? We’re changing the way real estate gets done with Primar…",
-      "url": "https://www.tiktok.com/@lifestyledesignrealtytx/video/7683249399564160270",
-      "metrics": {
-        "views": 200,
-        "likes": 7,
-        "comments": 0,
-        "shares": 0,
-        "engagement_rate": 3.5,
-        "duration_seconds": 30
       }
     }
   ],
