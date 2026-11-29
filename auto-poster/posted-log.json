@@ -27385,10 +27385,24 @@
     },
     {
       "type": "linkedin",
-      "status": "claimed",
+      "topic": "deal_story",
+      "brands": [
+        {
+          "label": "Peter",
+          "publishAt": "2026-11-29T14:00:00"
+        },
+        {
+          "label": "Steven",
+          "publishAt": "2026-11-29T14:30:00"
+        },
+        {
+          "label": "Lifestyle Design Realty",
+          "publishAt": "2026-11-29T15:00:00"
+        }
+      ],
       "timestamp": "2026-11-29T16:05:24.020Z",
       "runId": "46281658981",
-      "success": false
+      "success": true
     }
   ],
   "lastTemplateIndex": -1
