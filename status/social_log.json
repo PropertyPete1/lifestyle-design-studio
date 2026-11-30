@@ -1,5 +1,19 @@
 [
   {
+    "ts": "2026-11-30T17:05:51Z",
+    "type": "scheduled",
+    "title_or_slug": "788A2776-99DA-457B-B0B8-D4BD0EBE2F2D.mp4",
+    "detail": "reel accepted by scheduler, publication unconfirmed (lifestyledesignrealtyaustintx)",
+    "platform": "instagram"
+  },
+  {
+    "ts": "2026-11-30T17:05:51Z",
+    "type": "scheduled",
+    "title_or_slug": "788A2776-99DA-457B-B0B8-D4BD0EBE2F2D.mp4",
+    "detail": "reel accepted by scheduler, publication unconfirmed (propertypete01)",
+    "platform": "instagram"
+  },
+  {
     "ts": "2026-11-29T16:05:23Z",
     "type": "published",
     "title_or_slug": "A60C7891-154B-4BF9-A8E9-2272353F6F94.mp4",
@@ -683,20 +697,6 @@
     "type": "published",
     "title_or_slug": "7FF299C3-BFA6-44B0-BD68-D91993A3DE45.mp4",
     "detail": "reel confirmed published (lifestyledesignrealtyaustintx)",
-    "platform": "instagram"
-  },
-  {
-    "ts": "2026-10-11T21:13:42Z",
-    "type": "published",
-    "title_or_slug": "7FF299C3-BFA6-44B0-BD68-D91993A3DE45.mp4",
-    "detail": "reel confirmed published (propertypete01)",
-    "platform": "instagram"
-  },
-  {
-    "ts": "2026-10-10T21:07:59Z",
-    "type": "published",
-    "title_or_slug": "$290,990 for brand new construction in San Antonio. people move fast on these.",
-    "detail": "main Instagram — confirmed posted natively by owner",
     "platform": "instagram"
   }
 ]
