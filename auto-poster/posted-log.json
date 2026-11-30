@@ -27526,6 +27526,13 @@
           }
         ]
       }
+    },
+    {
+      "type": "linkedin",
+      "status": "claimed",
+      "timestamp": "2026-11-30T17:05:52.296Z",
+      "runId": "46468461746",
+      "success": false
     }
   ],
   "lastTemplateIndex": -1
