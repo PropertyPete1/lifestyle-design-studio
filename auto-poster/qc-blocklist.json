@@ -382,13 +382,13 @@
     },
     "1CnBLzK7RKv00aoRZIsUaZSNEc9C3mqaQ": {
       "filename": "6A650395-CC29-41F3-8B39-4BCD22D4B97C.mp4",
-      "reason": "AI vision: These are static images, not video content. Instagram Reels require video format, not still photographs.",
-      "blockedAt": "2026-12-02T16:36:21.216Z"
+      "reason": "AI vision: These are static images, not a video. Cannot assess video suitability without motion content.",
+      "blockedAt": "2026-12-02T15:22:58.619Z"
     },
     "1077liDIenn1Y92gBfX02W-4cdCdW14fg": {
       "filename": "48C8C479-84C7-453C-86C6-C81E76C15C7A.mp4",
-      "reason": "AI vision: These are static images, not a video. The first image is horizontal orientation, the second is vertical. Neither constitutes a video suitable for Instagram Reels.",
-      "blockedAt": "2026-12-02T17:03:19.138Z"
+      "reason": "AI vision: These are static images, not a video. The first image is horizontal (landscape) orientation, and the second is vertical but still a single frame. Neither constitutes video content suitable for Instagram Reels.",
+      "blockedAt": "2026-12-02T15:50:21.858Z"
     }
   }
 }
