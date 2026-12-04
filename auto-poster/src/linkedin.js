@@ -4,7 +4,9 @@
  * Generates and publishes text-only LinkedIn posts in Peter Allen's voice.
  * These are RECRUITING posts aimed at realtors/agents, NOT buyers.
  * 
- * 10 rotating topics + lead_overflow override on Tue/Fri.
+ * Rotating recruiting topics + lead_overflow override on Tue/Fri. No invented
+ * stories: every post is advice/opinion, gated by ethicsViolations() before it
+ * can be scheduled.
  * 4 format types rotated daily. Anti-repetition memory via linkedin-history.json.
  * Varied endings: comment question, soft DM CTA, or strong close (no ask).
  * 
@@ -77,7 +79,14 @@ const LEAD_OVERFLOW_CTA = `If this sounds like something you'd take on, send me 
 // Fill this in to allow specific claims in market_now posts.
 const MARKET_FACTS = ``;
 
-// ─── 10 RECRUITING TOPICS ───────────────────────────────────────────────────
+// ─── RECRUITING TOPICS ──────────────────────────────────────────────────────
+// 2026-12-03: "deal_story" and "team_wins" removed. The model has no real
+// transaction or team data, so those topics could only be met by INVENTING a
+// deal or a win and presenting it as fact. The Nov 29 deal_story post did
+// exactly that, mixed up the buyer/seller sides, and described calling the
+// other agent's sellers directly (an ethics violation). It went out under
+// Peter's, Steven's and the brokerage's names. Do not reintroduce topics that
+// ask for a "real" story the pipeline cannot supply.
 const LINKEDIN_TOPICS = [
   {
     key: "why_agents_leave",
@@ -110,21 +119,11 @@ const LINKEDIN_TOPICS = [
     angle: "Signs it is time to level up or switch teams. Help an agent recognize they have outgrown where they are and it is time for more.",
   },
   {
-    key: "deal_story",
-    label: "A deal story from this week",
-    angle: "A lesson from a real transaction this week. Keep it generic (no client names or addresses). Focus on the lesson, the pivot, or the thing that almost went wrong. Make agents nod because they have been there.",
-  },
-  {
     key: "market_now",
     label: "The market right now",
     angle: MARKET_FACTS
       ? `An honest take on the Texas market using ONLY these verified facts: ${MARKET_FACTS}. Focus on what smart agents are doing about it.`
       : "A timeless take on how smart agents navigate uncertain markets. Focus on pricing strategy, seller conversations, buyer psychology, and agent behavior. Do NOT state specific market-direction claims (prices rising/falling, inventory expanding/shrinking, rate levels). You do not have current data. Instead talk about timeless dynamics: pricing right beats chasing the market, how to talk to hesitant sellers, what separates agents who thrive in any market from those who wait for perfect conditions.",
-  },
-  {
-    key: "team_wins",
-    label: "Team wins",
-    angle: "Celebrating what the team accomplished recently. No names unless provided. Focus on the collective momentum, the culture of winning, and what it means to be part of something growing.",
   },
   {
     key: "unpopular_opinion",
@@ -143,8 +142,8 @@ const FORMATS = [
   },
   {
     key: "story",
-    label: "Story format (~150 words)",
-    instruction: "Write this as a mini-narrative (~150 words). Open in the middle of the action or with a specific moment. Build tension or insight. Land the lesson.",
+    label: "Reflection format (~150 words)",
+    instruction: "Write this as a short reflection (~150 words) on a situation EVERY agent recognizes, told in general terms (\"Every agent has had the deal where...\"), or on Peter's real journey from the facts given. Never a specific made-up event, client or deal. Build to the insight and land the lesson.",
     maxWords: 150,
   },
   {
@@ -313,7 +312,16 @@ HARD RULES:
 - No "Here's the thing" or "Let me be real" or "The truth is" openers. Those are overused.
 - NEVER ask clarifying questions. NEVER say you need more information. NEVER refuse. You have everything you need. Just write the post.
 - NEVER include meta-commentary like "I have what I need" or "Here's today's post" or "I'll write this as...". Start directly with the post content.
-- For "what I wish I knew" topics: draw from Peter's real journey — he started solo, built a team, learned to delegate, learned that splits don't matter if you have no support, learned that culture beats compensation. Pick one angle and write.
+- For "what I wish I knew" topics: draw ONLY from Peter's real journey — he started solo, built a team, learned to delegate, learned that splits don't matter if you have no support, learned that culture beats compensation. Pick one angle and write.
+
+ETHICS AND HONESTY (non-negotiable; you are a licensed Texas agent bound by TREC rules and the REALTOR Code of Ethics):
+- NEVER invent events. No made-up deals, listings, clients, buyers, sellers, agents, conversations, closings, numbers or results. No "had a listing this week", "a client told me", "I watched an agent this morning", "last month we closed". Write advice, principles and opinions, not fabricated stories.
+- NEVER describe or suggest contacting, calling, texting or negotiating with another agent's client, going around or bypassing a cooperating agent, or stepping into the other side of a deal. Communication with the other side goes through their agent.
+- NEVER criticize, blame or mock another agent, brokerage or the other side of a deal.
+- Keep representation straight: the listing agent represents the SELLER, the buyer's agent represents the BUYER. If a post mentions either side, never mix them up.
+- No earnings promises or dollar figures. No guarantees.
+- Use Texas terms (title company, option period, under contract). Never "escrow".
+- Nothing that could read as steering or preference by race, religion, national origin, sex, disability, familial status or any other protected class.
 
 Return ONLY the post text. No preamble, no quotes around it, no explanation. Start with the first word of the actual post.`;
 
@@ -416,6 +424,59 @@ function sanitizePost(raw) {
   return t;
 }
 
+// ─── ETHICS GATE ────────────────────────────────────────────────────────────
+// Deterministic backstop for the prompt rules above. A post that trips any of
+// these is regenerated once with the reason; if it still trips, nothing posts
+// that day (generateLinkedinPost throws, the caller releases the slot). A
+// missed day is cheap; an ethics violation under three names is not.
+const ETHICS_RULES = [
+  {
+    id: "contacts_other_sides_client",
+    re: /\b(call(?:ed|ing)?|text(?:ed|ing)?|email(?:ed|ing)?|contact(?:ed|ing)?|reach(?:ed|ing)? out to|talk(?:ed|ing)? to|met with|went to)\s+(?:the|their|his|her|those)\s+(?:sellers?|buyers?|clients?)\s+directly\b/i,
+    why: "describes contacting the other side's client directly",
+  },
+  {
+    id: "directly_with_other_side",
+    re: /\bdirectly\s+(?:to|with)\s+(?:the|their)\s+(?:sellers?|buyers?|clients?)\b/i,
+    why: "describes dealing directly with the other side's client",
+  },
+  {
+    id: "bypass_agent",
+    re: /\b(?:bypass(?:ed|ing)?|go(?:ing)? around|went around|cut(?:ting)? out|skip(?:ped|ping)?)\s+(?:the|their|his|her|another|other)\s+(?:\w+\s+)?(?:agent|realtor|broker)s?\b/i,
+    why: "describes going around another agent",
+  },
+  {
+    id: "fabricated_deal",
+    re: /(?:\b(?:I|we|I've|we've|I'd|we'd)\s+(?:just\s+)?|(?:^|[.!?]\s+))(?:had|got|took|landed|lost|closed|signed|picked up)\s+(?:a|an|this|one)\s+(?:new\s+)?(?:listing|deal|buyer|seller|client|closing|transaction|offer)\b/im,
+    why: "narrates a specific deal the pipeline cannot know about",
+  },
+  {
+    id: "recent_event_story",
+    re: /\b(?:this|last|earlier this)\s+(?:morning|week|weekend|month)\b|\byesterday\b|\bthe other day\b/i,
+    why: "frames the post as a recent real event",
+  },
+  {
+    id: "my_client_story",
+    re: /\b(?:my|our|a)\s+(?:client|buyer|seller)s?\s+(?:told|said|called|asked|texted|emailed|was|were|wanted|needed)\b/i,
+    why: "tells a client story",
+  },
+  {
+    id: "non_texas_term",
+    re: /\bescrow\b/i,
+    why: "uses 'escrow', which is not how Texas deals are described",
+  },
+  {
+    id: "dollar_figure",
+    re: /\$\s?\d/,
+    why: "contains a dollar figure",
+  },
+];
+
+export function ethicsViolations(text) {
+  const t = String(text || "");
+  return ETHICS_RULES.filter(r => r.re.test(t)).map(r => ({ id: r.id, why: r.why }));
+}
+
 function wordCount(s) {
   return s.split(/\s+/).filter(Boolean).length;
 }
@@ -514,6 +575,18 @@ export async function generateLinkedinPost(dateOverride = null) {
   }
 
   if (!body) throw new Error("LinkedIn author returned empty content");
+
+  // Ethics gate: regenerate once with the reasons, then refuse to post.
+  let violations = ethicsViolations(body);
+  if (violations.length) {
+    console.warn(`[LinkedIn] Ethics gate tripped (${violations.map(v => v.id).join(", ")}) — regenerating once`);
+    const reasons = violations.map(v => `- It ${v.why}.`).join("\n");
+    body = (await draft(`\n\nYour previous draft broke the ETHICS AND HONESTY rules:\n${reasons}\nWrite a new post that is advice or opinion only. No story, no events, no clients, no other agents' clients.`)) || body;
+    violations = ethicsViolations(body);
+    if (violations.length) {
+      throw new Error(`LinkedIn post blocked by the ethics gate (${violations.map(v => v.id).join(", ")}); nothing posted today`);
+    }
+  }
 
   // Hard trim if still over max words
   if (wordCount(body) > maxWords) {
