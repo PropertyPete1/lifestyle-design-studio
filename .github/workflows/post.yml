@@ -53,11 +53,14 @@ on:
     #   - cron: '30 20 * * *'
     #   - cron: '0 21 * * *'
     #   - cron: '30 21 * * *'
-    # TRIAL VARIANT: 8:15 AM CT = 13:15 UTC, 6:45 PM CT = 23:45 UTC.
-    # Posts to no social account — it renders a variant to Drive for review —
-    # so it is outside the one-a-day law and untouched by it.
-    - cron: '15 13 * * *'
-    - cron: '45 23 * * *'
+    # TRIAL VARIANT — RETIRED 2026-12-05. No slot fires.
+    # 8:15 AM CT = 13:15 UTC, 6:45 PM CT = 23:45 UTC. Both runs had been
+    # failing daily since the Metricool plan lapsed, and Peter asked for them
+    # off. COMMENTED, NOT DELETED: to resume, uncomment both lines. The job
+    # and `city: trial_variant` on the dispatch form are untouched, so a
+    # one-off trial needs no edit. tests/carousel-schedule.test.mjs holds this.
+    #   - cron: '15 13 * * *'
+    #   - cron: '45 23 * * *'
     # DAILY CAROUSEL — RETIRED 2026-09-04. No slot fires.
     #
     # It underperformed: 27 of the last 28 runs shipped `belowBar`, so the lane
@@ -213,6 +216,11 @@ jobs:
           # reader landed and listed in no workflow, which is why every run up
           # to now searched the whole Drive for the filename.
           DECISION_FOLDER_ID: ${{ vars.DECISION_FOLDER_ID }}
+          # The Metricool switch (src/main.js). OFF by default since the paid
+          # plan lapsed (2026-12-05): the run delivers to Drive "Ready to Post"
+          # and logs, and makes no Metricool call. Set the repo variable
+          # METRICOOL_ENABLED to "true" to restore the satellite fan-out.
+          METRICOOL_ENABLED: ${{ vars.METRICOOL_ENABLED || 'false' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
           FORCE: ${{ github.event.inputs.force || 'false' }}
           TEST_DELIVERY_ONLY: ${{ github.event.inputs.test_delivery_only || 'false' }}

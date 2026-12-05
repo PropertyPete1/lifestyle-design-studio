@@ -110,11 +110,12 @@ describe("the carousel is off the schedule", () => {
     );
   });
 
-  test("the scheduled job set is exactly the two non-carousel lanes", () => {
-    // One reel job since 2026-09-24 (one slot a day, market by rotation) plus
-    // the trial variant, which posts nowhere.
+  test("the scheduled job set is exactly the daily reel", () => {
+    // One reel job since 2026-09-24 (one slot a day, market by rotation). The
+    // trial variant's two crons were retired 2026-12-05, so it is
+    // dispatch-only now.
     const reached = [...new Set(scheduled.flatMap((c) => jobsReachableByCron(all, c)))].sort();
-    assert.deepEqual(reached, ["post-daily", "trial-variant"]);
+    assert.deepEqual(reached, ["post-daily"]);
   });
 
   /**
@@ -165,10 +166,20 @@ describe("the daily schedule is ONE slot a day — 2026-09-24", () => {
     // regimes, inside the 11am-1pm CT band Metricool rates best. The pin moved
     // deliberately — if it moved and you did not mean it, that is the bug this
     // test exists for.
+    // UPDATED 2026-12-05: the trial variant's am/pm crons are retired.
     assert.deepEqual(crons(DAILY), [
       "45 17 * * *", "15 18 * * *",  // the daily reel + backup
-      "15 13 * * *", "45 23 * * *",  // trial variant am/pm
     ]);
+  });
+
+  test("the retired trial-variant crons are commented, not deleted", () => {
+    // Retired 2026-12-05 at Peter's ask after both runs failed daily. Same
+    // house rule as the city slots below: resuming is an uncomment.
+    const raw = readFileSync(DAILY, "utf-8");
+    for (const c of ["15 13 * * *", "45 23 * * *"]) {
+      assert.ok(raw.includes(`#   - cron: '${c}'`), `${c} should be commented out, not removed`);
+      assert.ok(!crons(DAILY).includes(c), `${c} must not be a live cron`);
+    }
   });
 
   test("the retired city crons are commented, not deleted", () => {
@@ -205,7 +216,8 @@ describe("the daily schedule is ONE slot a day — 2026-09-24", () => {
   test("each scheduled job answers to exactly its own two crons", () => {
     const expected = {
       "post-daily": ["45 17 * * *", "15 18 * * *"],
-      "trial-variant": ["15 13 * * *", "45 23 * * *"],
+      // Retired 2026-12-05: still named in the job's `if`, bound to no live cron.
+      "trial-variant": [],
     };
     for (const [job, wanted] of Object.entries(expected)) {
       const bound = crons(DAILY).filter((c) => code(all[job]).includes(`'${c}'`));

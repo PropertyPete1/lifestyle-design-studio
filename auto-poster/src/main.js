@@ -96,6 +96,17 @@ const HOOK_GUIDANCE = process.env.HOOK_GUIDANCE !== "false";
 const CITY = process.env.CITY || "san_antonio";
 const FORCE = process.env.FORCE === "true"; // Manual override to bypass the content-duplicate guard
 const TEST_DELIVERY_ONLY = process.env.TEST_DELIVERY_ONLY === "true"; // Test delivery pipeline only — no social posts, no log entry
+// METRICOOL SWITCH (2026-12-05). Metricool's paid plan lapsed in late Nov and
+// the free plan has no API, so every call returns 401 — and the 401 at upload
+// killed the run BEFORE the Drive delivery, so nothing reached "Ready to Post".
+// Peter now posts the main account by hand from Chrome, so the daily run's job
+// is: pick, edit, caption, deliver to Drive, log. With the switch off the run
+// makes NO Metricool call (no IG check, no upload, no satellite fan-out, no
+// LinkedIn post) and still delivers and logs. Set the repo variable
+// METRICOOL_ENABLED to "true" to bring the fan-out back once a paid plan is on.
+// post.yml defaults it to "false"; unset in the process (local runs) means ON,
+// so nothing changes for a run that does not go through the workflow.
+const METRICOOL_ENABLED = process.env.METRICOOL_ENABLED !== "false";
 const FORCE_VIDEO_ID = process.env.FORCE_VIDEO_ID || ""; // Pin a specific Drive file ID for testing
 // "am" is the ONE live slot (cadence.js DAILY_SLOT) since 2026-09-24; "pm" is
 // retired for every city and stands down at the cadence gate. Passed by
@@ -433,6 +444,7 @@ async function main() {
   console.log("\n[Step 1] Checking Instagram for recent posts (30 days)...");
   let igPosts = [];
   try {
+    if (!METRICOOL_ENABLED) throw new Error("Metricool is switched off (METRICOOL_ENABLED=false)");
     igPosts = await getRecentIgPosts(30);
   } catch (err) {
     console.warn(`[Step 1] IG check failed (non-fatal): ${err.message}`);
@@ -818,7 +830,11 @@ async function main() {
   // one-a-day law — leaving LinkedIn pinned to it would have silenced the
   // recruiting post without anyone deciding to. The claim (linkedin-claim.js)
   // plus the 20-hour guard hold it to once a day however many runs reach here.
-  if (SLOT === DAILY_SLOT && !TEST_DELIVERY_ONLY) {
+  if (SLOT === DAILY_SLOT && !TEST_DELIVERY_ONLY && !METRICOOL_ENABLED) {
+    // LinkedIn posts through Metricool too; with the switch off it would only
+    // fail, claim and release the slot every day. Say so and move on.
+    console.log("\n[LinkedIn] Skipped — Metricool is switched off (METRICOOL_ENABLED=false)");
+  } else if (SLOT === DAILY_SLOT && !TEST_DELIVERY_ONLY) {
     const hasRecentLinkedin = hasRecentLinkedinPost(log, 20);
 
     if (hasRecentLinkedin) {
@@ -1507,6 +1523,9 @@ async function postVideo(video, log, igWithHashes, matchCache, existingVideoPath
     if (DRY_RUN || TEST_DELIVERY_ONLY) {
       mediaUrl = "https://test-delivery-placeholder.example.com/video.mp4";
       console.log(`[Post] ${TEST_DELIVERY_ONLY ? "TEST_DELIVERY_ONLY" : "DRY RUN"} — skipping Metricool upload`);
+    } else if (!METRICOOL_ENABLED) {
+      mediaUrl = null;
+      console.log("[Post] Metricool switched off — skipping upload (the reel goes to Drive for a native post)");
     } else {
       const uploadBuffer = readFileSync(videoToUpload);
       const uploadResult = await uploadVideoToMetricool(uploadBuffer, video.name);
@@ -1529,6 +1548,9 @@ async function postVideo(video, log, igWithHashes, matchCache, existingVideoPath
     let result = { brands: [], platforms: "skipped (TEST_DELIVERY_ONLY)" };
     if (TEST_DELIVERY_ONLY) {
       console.log("[Post] TEST_DELIVERY_ONLY — skipping createPost (no social posts will be made)");
+    } else if (!METRICOOL_ENABLED) {
+      result = { brands: [], platforms: "none via Metricool (switched off) — main IG posted natively from Drive" };
+      console.log("[Post] Metricool switched off — no satellite fan-out; delivering to Drive only");
     } else {
       console.log("[Post] Creating post on all brands (main IG withheld for manual post)...");
       result = await createPost(mediaUrl, caption, { dryRun: DRY_RUN, prefetched, mainBrandSkipIG: true });
@@ -1653,7 +1675,8 @@ async function postVideo(video, log, igWithHashes, matchCache, existingVideoPath
             overlay_community: !!videoOverlays?.community,
           },
         },
-        platforms: ["tiktok", "youtube", "satellite_ig"],
+        platforms: METRICOOL_ENABLED ? ["tiktok", "youtube", "satellite_ig"] : [],
+        metricool: METRICOOL_ENABLED ? "on" : "off",
         mainIgDelivery: deliveryResult ? "delivered" : "delivery_failed_owner_must_post",
         deliveryDriveLink: deliveryResult?.driveLink || null,
         brands: brandSummary,
