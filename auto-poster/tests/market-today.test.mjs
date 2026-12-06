@@ -183,6 +183,17 @@ describe("post.yml's Resolve today's market step", () => {
     });
   }
 
+  test("workflow_dispatch city=today takes the cron path: today's market, from the rotation", () => {
+    // The daily check-in dispatches with city=today because GitHub fires the
+    // 17:45 UTC cron hours late; the dispatch must resolve the market the
+    // same way the cron does rather than echo a city back.
+    const r = runMarketStep({ event: "workflow_dispatch", city: "today" });
+    assert.equal(r.status, 0, r.stderr);
+    const out = parse(r.output);
+    assert.equal(out.city, marketForDay(chicagoDay(new Date())));
+    assert.equal(out.market_source, "rotation");
+  });
+
   test("a city the law does not know still fails the step", () => {
     // Under `bash -e` without pipefail a pipeline's status is its LAST
     // command's, so this holds only because grep finds nothing to pass.
