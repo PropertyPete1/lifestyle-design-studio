@@ -27725,6 +27725,57 @@
       "metricool": "off",
       "mainIgDelivery": "delivered",
       "deliveryDriveLink": "https://drive.google.com/file/d/1xG1yaEBOXc5U0cq9WMSiy6VbPPmS7oUy/view"
+    },
+    {
+      "driveFileId": "1eEApIbC8tdTqnyb1giUfRnEk6E4De8Kf",
+      "fileName": "AA48C44A-BFE9-46CB-A5D5-774EA9DD2942.mp4",
+      "city": "austin",
+      "caption": "the kitchen in this one made me stop mid-tour 😮‍💨\n\nnew construction like this doesn't sit long in Austin\n\n✨ everyday living hits\n• brand new build with modern finishes and a smart open layout\n• huge",
+      "voiceover": false,
+      "platforms": [],
+      "timestamp": "2026-12-06T18:55:19.506Z",
+      "success": true,
+      "slot": "am",
+      "spoken_city": "Austin",
+      "voiceover_reason": "source_has_speech",
+      "voiceover_note": "voiceover skipped: source has speech (44 words transcribed) — the person talking is the content",
+      "voiceover_transcript": "Hi, my name is Peter Parker. You don't remember me, but we used to know each other. Something bad was going to happen in the only way to stop it was to make everyone forget about me. I'm not just Peter Parker. I'm Spider-Man.",
+      "content_hash": "077fff0000ff7f00:7f7f7e3f3f070200:70c087674387c0f0:ffffc77e7f730100:ffffff7f1f010000",
+      "captions_burned": false,
+      "caption_scan": {
+        "detected": true,
+        "ocr_unavailable": false,
+        "text_frames": 8,
+        "novel_texts": 8
+      },
+      "freshness": "re_encoded",
+      "hook_plate": {
+        "burned": false,
+        "reason": "source already carries burned-in text — a plate over it is the caption-over-captions class",
+        "text": null,
+        "hold_seconds": 3
+      },
+      "generation": {
+        "engine": "variation-v1",
+        "hook_style": "bold_claim",
+        "hook_style_source": "brief_explore",
+        "excluded_style": "story_open",
+        "hook_plate_burned": false,
+        "caption_source": "fresh",
+        "caption_length_bucket": "medium",
+        "caption_length_source": "brief_explore",
+        "brief_generated_at": "2026-12-01T05:58:01.195Z",
+        "decision_hooks": 0,
+        "decision_file_at": null,
+        "topic": {
+          "price_overlay": false,
+          "community_kb": false,
+          "overlay_community": false
+        }
+      },
+      "metricool": "off",
+      "mainIgDelivery": "delivered",
+      "deliveryDriveLink": "https://drive.google.com/file/d/1TKJqrwsT4aP-7Ijy9k9GPE4FKZSOSDWP/view"
     }
   ],
   "lastTemplateIndex": -1
