@@ -104,110 +104,6 @@
   ],
   "holds": [
     {
-      "at": "2026-12-01T17:32:56.051Z",
-      "day": "2026-12-01",
-      "target": 1,
-      "proposed": null,
-      "reason": "no posts_per_day in the decision file",
-      "run_id": "46704041674"
-    },
-    {
-      "at": "2026-12-01T19:03:56.443Z",
-      "day": "2026-12-01",
-      "target": 1,
-      "proposed": null,
-      "reason": "no posts_per_day in the decision file",
-      "run_id": "46721642275"
-    },
-    {
-      "at": "2026-12-01T19:33:14.691Z",
-      "day": "2026-12-01",
-      "target": 1,
-      "proposed": null,
-      "reason": "no posts_per_day in the decision file",
-      "run_id": "46727262173"
-    },
-    {
-      "at": "2026-12-01T20:03:16.333Z",
-      "day": "2026-12-01",
-      "target": 1,
-      "proposed": null,
-      "reason": "no posts_per_day in the decision file",
-      "run_id": "46732967707"
-    },
-    {
-      "at": "2026-12-01T20:31:52.591Z",
-      "day": "2026-12-01",
-      "target": 1,
-      "proposed": null,
-      "reason": "no posts_per_day in the decision file",
-      "run_id": "46738421910"
-    },
-    {
-      "at": "2026-12-01T21:03:50.703Z",
-      "day": "2026-12-01",
-      "target": 1,
-      "proposed": null,
-      "reason": "no posts_per_day in the decision file",
-      "run_id": "46744274740"
-    },
-    {
-      "at": "2026-12-01T21:32:32.630Z",
-      "day": "2026-12-01",
-      "target": 1,
-      "proposed": null,
-      "reason": "no posts_per_day in the decision file",
-      "run_id": "46749684998"
-    },
-    {
-      "at": "2026-12-02T14:52:05.833Z",
-      "day": "2026-12-02",
-      "target": 1,
-      "proposed": null,
-      "reason": "no posts_per_day in the decision file",
-      "run_id": "46904788443"
-    },
-    {
-      "at": "2026-12-02T16:06:11.347Z",
-      "day": "2026-12-02",
-      "target": 1,
-      "proposed": null,
-      "reason": "no posts_per_day in the decision file",
-      "run_id": "46910154455"
-    },
-    {
-      "at": "2026-12-02T17:20:45.322Z",
-      "day": "2026-12-02",
-      "target": 1,
-      "proposed": null,
-      "reason": "no posts_per_day in the decision file",
-      "run_id": "46930758496"
-    },
-    {
-      "at": "2026-12-02T17:32:33.761Z",
-      "day": "2026-12-02",
-      "target": 1,
-      "proposed": null,
-      "reason": "no posts_per_day in the decision file",
-      "run_id": "46933563532"
-    },
-    {
-      "at": "2026-12-02T19:03:21.917Z",
-      "day": "2026-12-02",
-      "target": 1,
-      "proposed": null,
-      "reason": "no posts_per_day in the decision file",
-      "run_id": "46946417658"
-    },
-    {
-      "at": "2026-12-02T19:32:47.255Z",
-      "day": "2026-12-02",
-      "target": 1,
-      "proposed": null,
-      "reason": "no posts_per_day in the decision file",
-      "run_id": "46952801036"
-    },
-    {
       "at": "2026-12-02T20:02:38.915Z",
       "day": "2026-12-02",
       "target": 1,
@@ -502,6 +398,110 @@
       "proposed": null,
       "reason": "no posts_per_day in the decision file",
       "run_id": "47582605575"
+    },
+    {
+      "at": "2026-12-06T18:52:25.223Z",
+      "day": "2026-12-06",
+      "target": 1,
+      "proposed": null,
+      "reason": "no posts_per_day in the decision file",
+      "run_id": "47687712018"
+    },
+    {
+      "at": "2026-12-07T16:04:00.330Z",
+      "day": "2026-12-07",
+      "target": 1,
+      "proposed": null,
+      "reason": "no posts_per_day in the decision file",
+      "run_id": "47861344033"
+    },
+    {
+      "at": "2026-12-07T16:34:11.066Z",
+      "day": "2026-12-07",
+      "target": 1,
+      "proposed": null,
+      "reason": "no posts_per_day in the decision file",
+      "run_id": "47867472370"
+    },
+    {
+      "at": "2026-12-07T17:03:25.435Z",
+      "day": "2026-12-07",
+      "target": 1,
+      "proposed": null,
+      "reason": "no posts_per_day in the decision file",
+      "run_id": "47873627430"
+    },
+    {
+      "at": "2026-12-07T17:38:07.548Z",
+      "day": "2026-12-07",
+      "target": 1,
+      "proposed": null,
+      "reason": "no posts_per_day in the decision file",
+      "run_id": "47879634544"
+    },
+    {
+      "at": "2026-12-07T19:06:05.434Z",
+      "day": "2026-12-07",
+      "target": 1,
+      "proposed": null,
+      "reason": "no posts_per_day in the decision file",
+      "run_id": "47897459679"
+    },
+    {
+      "at": "2026-12-07T19:36:01.662Z",
+      "day": "2026-12-07",
+      "target": 1,
+      "proposed": null,
+      "reason": "no posts_per_day in the decision file",
+      "run_id": "47900850648"
+    },
+    {
+      "at": "2026-12-07T20:08:00.980Z",
+      "day": "2026-12-07",
+      "target": 1,
+      "proposed": null,
+      "reason": "no posts_per_day in the decision file",
+      "run_id": "47906420407"
+    },
+    {
+      "at": "2026-12-07T20:33:31.114Z",
+      "day": "2026-12-07",
+      "target": 1,
+      "proposed": null,
+      "reason": "no posts_per_day in the decision file",
+      "run_id": "47912349779"
+    },
+    {
+      "at": "2026-12-07T21:02:47.300Z",
+      "day": "2026-12-07",
+      "target": 1,
+      "proposed": null,
+      "reason": "no posts_per_day in the decision file",
+      "run_id": "47918039943"
+    },
+    {
+      "at": "2026-12-07T21:34:53.011Z",
+      "day": "2026-12-07",
+      "target": 1,
+      "proposed": null,
+      "reason": "no posts_per_day in the decision file",
+      "run_id": "47923864246"
+    },
+    {
+      "at": "2026-12-08T05:49:51.206Z",
+      "day": "2026-12-07",
+      "target": 1,
+      "proposed": null,
+      "reason": "no posts_per_day in the decision file",
+      "run_id": "47997035026"
+    },
+    {
+      "at": "2026-12-08T06:06:22.956Z",
+      "day": "2026-12-08",
+      "target": 1,
+      "proposed": null,
+      "reason": "no posts_per_day in the decision file",
+      "run_id": "47999252594"
     }
   ]
 }
