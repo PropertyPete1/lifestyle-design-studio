@@ -16,6 +16,7 @@
 
 import { readFileSync, statSync } from "fs";
 import { basename } from "path";
+import { chicagoDay } from "./cadence.js";
 
 const READY_TO_POST_FOLDER_NAME = "Ready to Post";
 const OWNER_EMAIL = "peter@lifestyledesignrealty.com";
@@ -165,7 +166,10 @@ async function getOrCreateFolder(accessToken) {
  */
 async function uploadToReadyFolder(accessToken, videoPath, city, mimeType = "video/mp4") {
   const folderId = await getOrCreateFolder(accessToken);
-  const fileName = `${city.toUpperCase()}_${new Date().toISOString().slice(0, 10)}_${basename(videoPath)}`;
+  // Chicago date, not UTC: a run after 6 PM CT named the reel for tomorrow
+  // (DALLAS_2026-12-08 was the Dec 7 reel), and the 1 PM check-in finds
+  // "today's" reel by the date in this name.
+  const fileName = `${city.toUpperCase()}_${chicagoDay(new Date())}_${basename(videoPath)}`;
   const fileSize = statSync(videoPath).size;
   const fileBuffer = readFileSync(videoPath);
 
@@ -549,7 +553,7 @@ async function sendEmailBackup(accessToken, { city, caption, driveLink, fileName
 async function writeManifestFile(accessToken, { city, caption, driveLink, fileName, fileId }) {
   try {
     const folderId = await getOrCreateFolder(accessToken);
-    const manifestName = `MANIFEST_${city.toUpperCase()}_${new Date().toISOString().slice(0, 10)}.txt`;
+    const manifestName = `MANIFEST_${city.toUpperCase()}_${chicagoDay(new Date())}.txt`;
     const manifestContent = [
       `═══════════════════════════════════════════════`,
       `  DELIVERY MANIFEST — ${city.toUpperCase()}`,
