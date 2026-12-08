@@ -1,42 +1,30 @@
 {
   "brand": "lifestyle",
   "engine": "learn-v1",
-  "generated_at": "2026-12-01T05:58:01.195Z",
+  "generated_at": "2026-12-08T04:31:29.251Z",
   "window_days": 28,
   "sample": {
-    "posts_scored": 24,
-    "posts_scored_all_media": 24,
-    "posts_unjoined": 2,
-    "analytics_rows_joined": 48,
-    "analytics_rows_unattributed": 702,
+    "posts_scored": 17,
+    "posts_scored_all_media": 17,
+    "posts_unjoined": 4,
+    "analytics_rows_joined": 34,
+    "analytics_rows_unattributed": 716,
     "provenance": {
-      "tagged": 24,
+      "tagged": 17,
       "inferred": 0
     }
   },
   "hook_styles": {
-    "story_open": {
-      "n": 4,
-      "score": 148,
-      "median": 136,
-      "verdict": "mid"
-    },
-    "pattern_interrupt": {
-      "n": 4,
-      "score": 157,
-      "median": 154,
-      "verdict": "mid"
-    },
     "bold_claim": {
-      "n": 5,
-      "score": 132,
-      "median": 138,
+      "n": 4,
+      "score": 147,
+      "median": 144,
       "verdict": "mid"
     },
     "stat": {
-      "n": 5,
-      "score": 239,
-      "median": 108,
+      "n": 4,
+      "score": 95,
+      "median": 106,
       "verdict": "mid"
     },
     "question": {
@@ -44,6 +32,18 @@
       "score": 150,
       "median": 110,
       "verdict": "mid"
+    },
+    "pattern_interrupt": {
+      "n": 1,
+      "score": 198,
+      "median": 198,
+      "verdict": "insufficient_sample"
+    },
+    "story_open": {
+      "n": 2,
+      "score": 178,
+      "median": 178,
+      "verdict": "insufficient_sample"
     },
     "pov": {
       "n": 3,
@@ -54,21 +54,21 @@
   },
   "caption_lengths": {
     "medium": {
-      "n": 7,
-      "score": 188,
+      "n": 5,
+      "score": 199,
       "median": 150,
       "verdict": "mid"
     },
     "long": {
-      "n": 9,
-      "score": 190,
-      "median": 110,
+      "n": 6,
+      "score": 119,
+      "median": 112,
       "verdict": "mid"
     },
     "short": {
-      "n": 4,
-      "score": 223,
-      "median": 146,
+      "n": 3,
+      "score": 260,
+      "median": 180,
       "verdict": "winner"
     }
   },
@@ -76,9 +76,9 @@
     "analyzed_only": true,
     "table": {
       "am": {
-        "n": 24,
-        "score": 189,
-        "median": 125,
+        "n": 17,
+        "score": 175,
+        "median": 138,
         "verdict": "winner"
       }
     }
@@ -86,22 +86,22 @@
   "cities": {
     "analyzed_only": true,
     "table": {
-      "austin": {
-        "n": 9,
-        "score": 170,
-        "median": 114,
-        "verdict": "mid"
-      },
       "dallas": {
-        "n": 7,
-        "score": 275,
+        "n": 5,
+        "score": 204,
         "median": 150,
         "verdict": "winner"
       },
       "san_antonio": {
-        "n": 8,
-        "score": 135,
+        "n": 6,
+        "score": 130,
         "median": 114,
+        "verdict": "mid"
+      },
+      "austin": {
+        "n": 6,
+        "score": 197,
+        "median": 116,
         "verdict": "mid"
       }
     }
@@ -110,24 +110,14 @@
     "analyzed_only": true,
     "table": {
       "no_plate": {
-        "n": 24,
-        "score": 189,
-        "median": 125,
+        "n": 17,
+        "score": 175,
+        "median": 138,
         "verdict": "winner"
       }
     }
   },
   "top_hooks": [
-    {
-      "hook": "Brand new construction in Fort Worth just hit the market and these move fast.",
-      "hook_style": "stat",
-      "provenance": "tagged",
-      "score": 819,
-      "score_basis": "instagram_median",
-      "ig_views_median": 833,
-      "city": "dallas",
-      "posted": "2026-11-07T21:24:41.290Z"
-    },
     {
       "hook": "POV: you just walked into your first brand new home and everything is exactly how you imagined it.",
       "hook_style": "pov",
@@ -159,14 +149,24 @@
       "posted": "2026-11-27T17:06:15.943Z"
     },
     {
-      "hook": "Stop scrolling. this is what new construction should look like.",
-      "hook_style": "pattern_interrupt",
+      "hook": "the kind of space that makes you forget you're house hunting and start imagining your actual life here",
+      "hook_style": "story_open",
       "provenance": "tagged",
-      "score": 227,
+      "score": 213,
       "score_basis": "instagram_median",
       "ig_views_median": 216,
       "city": "san_antonio",
-      "posted": "2026-11-08T16:08:11.650Z"
+      "posted": "2026-11-14T16:04:57.121Z"
+    },
+    {
+      "hook": "Stop scrolling. Look at this ceiling.",
+      "hook_style": "pattern_interrupt",
+      "provenance": "tagged",
+      "score": 198,
+      "score_basis": "instagram_median",
+      "ig_views_median": 214,
+      "city": "dallas",
+      "posted": "2026-11-13T22:58:29.678Z"
     }
   ],
   "kill_list": [],
@@ -207,8 +207,8 @@
     }
   ],
   "caveats": [
-    "24 posts scored over the last 28 days; values with fewer than 3 posts are marked insufficient_sample and never ranked or killed.",
-    "2 posted reels had no matching analytics rows (usually: posted within the last day, before metrics exist). They are excluded, not zeroed.",
+    "17 posts scored over the last 28 days; values with fewer than 3 posts are marked insufficient_sample and never ranked or killed.",
+    "4 posted reels had no matching analytics rows (usually: posted within the last day, before metrics exist). They are excluded, not zeroed.",
     "Posting slots are set by the cron, not chosen per post — the slot table is analysis, not a controlled experiment.",
     "Scores are not comparable across platforms; the headline score is the median across the brand's Instagram accounts."
   ]
