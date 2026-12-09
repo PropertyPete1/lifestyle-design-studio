@@ -210,8 +210,8 @@ export function chicagoDay(dateLike) {
 /**
  * Is this posted-log row a realty main-lane publish?
  *
- * The discriminator is a NON-EMPTY platforms array plus the absence of a `type`
- * tag. Every other lane is excluded by one of those two: trial_variant,
+ * The discriminator is a NON-EMPTY platforms array (or, with Metricool off, a
+ * delivered Drive reel) plus the absence of a `type` tag. Every other lane is excluded by one of those two: trial_variant,
  * linkedin and the ldt_* lanes all set `type`, and trial_variant additionally
  * sets platforms: []. manual_confirm rows carry neither `platforms` nor `type`,
  * so they are excluded explicitly by source/platform rather than by accident.
@@ -221,6 +221,13 @@ export function isRealtyPublish(row) {
   if (row.type) return false;
   if (row.brand && row.brand !== "realty") return false;
   if (row.source === "manual_confirm" || row.platform === "instagram_main_native") return false;
+  // METRICOOL OFF (since 2026-12-05): the main lane posts nowhere itself and
+  // records platforms: [], delivering the reel to Drive "Ready to Post" for a
+  // native Instagram post. That delivery IS the day's one publish. Without
+  // this, the gate counted 0/1 all day and a late cron made a second reel the
+  // same Chicago day (Dec 8: SA at 00:10 CT and again at 21:00 CT). A failed
+  // delivery does not count, so a later run can still make the day's reel.
+  if (row.metricool === "off") return row.mainIgDelivery === "delivered";
   return Array.isArray(row.platforms) && row.platforms.length > 0;
 }
 

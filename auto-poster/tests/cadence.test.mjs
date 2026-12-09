@@ -102,6 +102,24 @@ describe("what counts as a publish — and what must not", () => {
     assert.equal(isRealtyPublish({ ...publish("2026-09-09"), platforms: [] }), false);
   });
 
+  test("Metricool off: a reel delivered to Drive counts as the day's publish", () => {
+    const row = { ...publish("2026-12-08"), platforms: [], metricool: "off", mainIgDelivery: "delivered" };
+    assert.equal(isRealtyPublish(row), true);
+    // Dec 8 2026: SA delivered at 00:10 CT; the late cron at 21:00 CT must see 1/1.
+    const log = { posts: [{ ...row, timestamp: "2026-12-08T06:10:24.950Z" }] };
+    assert.equal(countPublishesToday(log, new Date("2026-12-09T02:54:46Z")), 1);
+  });
+
+  test("Metricool off: a failed delivery does not count, so the day can still get its reel", () => {
+    const row = { ...publish("2026-12-08"), platforms: [], metricool: "off", mainIgDelivery: "delivery_failed_owner_must_post" };
+    assert.equal(isRealtyPublish(row), false);
+  });
+
+  test("Metricool off does not let a trial_variant row count", () => {
+    const row = { ...publish("2026-12-08"), platforms: [], type: "trial_variant", metricool: "off", mainIgDelivery: "delivered" };
+    assert.equal(isRealtyPublish(row), false);
+  });
+
   test("the fan-out does not multiply the count — one publish is one", () => {
     // The row says ["tiktok","youtube","satellite_ig"] and the real fan-out is
     // five publications. Neither number is what we cap.
