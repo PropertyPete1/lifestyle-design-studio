@@ -27936,6 +27936,64 @@
       "metricool": "off",
       "mainIgDelivery": "delivered",
       "deliveryDriveLink": "https://drive.google.com/file/d/1MdLW6rO_bFcPU2Vqc7xUWdQjH_8MUkO_/view"
+    },
+    {
+      "driveFileId": "1wMXWiwUevD9mzO3OEhHQ72CDmC5KRYv2",
+      "fileName": "E7B4A10C-4CD6-4CE3-BA6C-F73BB0170935.mp4",
+      "city": "austin",
+      "caption": "🏡 Hill Country views protected canyons and a new build starting in the $639s 😮‍💨🔥 this is the kind of lot and layout that makes you stop scrolling. ⭐️FILL OUT THE LINK IN BIO FOR INFO⭐️\n🏡 Newly c",
+      "voiceover": true,
+      "platforms": [],
+      "timestamp": "2026-12-09T17:06:46.652Z",
+      "success": true,
+      "slot": "am",
+      "spoken_city": "Austin",
+      "voiceover_reason": "music_only_add_voiceover",
+      "voiceover_transcript": "Come and!",
+      "voiceover_persona": "storyteller",
+      "number_honesty": {
+        "checked": true,
+        "attempts": 1,
+        "violations": [],
+        "fallback_used": true
+      },
+      "content_hash": "ffffff01023fe301:ffff38000205ffff:ff3713c1858bfe7f:3e9cdba38700faff:fefefe3a38387e7c",
+      "captions_burned": false,
+      "captions_skip_reason": "source_has_burned_captions",
+      "caption_scan": {
+        "detected": true,
+        "ocr_unavailable": false,
+        "text_frames": 7,
+        "novel_texts": 7
+      },
+      "freshness": "re_encoded",
+      "hook_plate": {
+        "burned": false,
+        "reason": "source already carries burned-in text — a plate over it is the caption-over-captions class",
+        "text": null,
+        "hold_seconds": 3
+      },
+      "generation": {
+        "engine": "variation-v1",
+        "hook_style": "question",
+        "hook_style_source": "brief_exploit",
+        "excluded_style": "stat",
+        "hook_plate_burned": false,
+        "caption_source": "restructured",
+        "caption_length_bucket": null,
+        "caption_length_source": "restructured",
+        "brief_generated_at": "2026-12-08T04:31:29.251Z",
+        "decision_hooks": 0,
+        "decision_file_at": null,
+        "topic": {
+          "price_overlay": false,
+          "community_kb": false,
+          "overlay_community": false
+        }
+      },
+      "metricool": "off",
+      "mainIgDelivery": "delivered",
+      "deliveryDriveLink": "https://drive.google.com/file/d/1ug9jrNoGwEoMUngkQBXtq2SL99CltT1X/view"
     }
   ],
   "lastTemplateIndex": -1
