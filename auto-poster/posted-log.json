@@ -27885,6 +27885,57 @@
       "metricool": "off",
       "mainIgDelivery": "delivered",
       "deliveryDriveLink": "https://drive.google.com/file/d/1UEeUPPtKUushGa37F4Yrlq2yFyaZMvbu/view"
+    },
+    {
+      "driveFileId": "1cFxQYXfBA_slqzVp6jHlxlUEhsoNdItz",
+      "fileName": "7BB919B7-7D0F-4FB1-BC47-AE11EED5FEC0.mp4",
+      "city": "san_antonio",
+      "caption": "🪟 mature trees move in ready homes and pricing from the mid three forties to the five eighties 😮‍💨🏡 this is the kind of new construction that makes you stop scrolling\n\n🍽️ kitchen island or sunset",
+      "voiceover": false,
+      "platforms": [],
+      "timestamp": "2026-12-09T03:00:32.965Z",
+      "success": true,
+      "slot": "am",
+      "spoken_city": "San Antonio",
+      "voiceover_reason": "source_has_speech",
+      "voiceover_note": "voiceover skipped: source has speech (53 words transcribed) — the person talking is the content",
+      "voiceover_transcript": "Quick payment math price is $349,000. And down payment is zero for an example. Loan is $348,000. Raid is $58.99% fixed just kidding. It's $3.99 fixed on a 30 loan. Taxes are $4,200,000. It's $1,200 a year. PMI is 0.5% estimated payment is $2,259. A comment home and let's get your next home.",
+      "content_hash": "ffffff01000f0000:07bfbfad881cbe0c:fffcf0e767fce000:fcfcc8c0c0fe627f:ff7f7ff7f7820100",
+      "captions_burned": false,
+      "caption_scan": {
+        "detected": true,
+        "ocr_unavailable": false,
+        "text_frames": 8,
+        "novel_texts": 8
+      },
+      "freshness": "re_encoded",
+      "hook_plate": {
+        "burned": false,
+        "reason": "source already carries burned-in text — a plate over it is the caption-over-captions class",
+        "text": null,
+        "hold_seconds": 3
+      },
+      "generation": {
+        "engine": "variation-v1",
+        "hook_style": "stat",
+        "hook_style_source": "brief_explore",
+        "excluded_style": "pattern_interrupt",
+        "hook_plate_burned": false,
+        "caption_source": "restructured",
+        "caption_length_bucket": null,
+        "caption_length_source": "restructured",
+        "brief_generated_at": "2026-12-08T04:31:29.251Z",
+        "decision_hooks": 0,
+        "decision_file_at": null,
+        "topic": {
+          "price_overlay": false,
+          "community_kb": false,
+          "overlay_community": false
+        }
+      },
+      "metricool": "off",
+      "mainIgDelivery": "delivered",
+      "deliveryDriveLink": "https://drive.google.com/file/d/1MdLW6rO_bFcPU2Vqc7xUWdQjH_8MUkO_/view"
     }
   ],
   "lastTemplateIndex": -1
