@@ -27994,6 +27994,57 @@
       "metricool": "off",
       "mainIgDelivery": "delivered",
       "deliveryDriveLink": "https://drive.google.com/file/d/1ug9jrNoGwEoMUngkQBXtq2SL99CltT1X/view"
+    },
+    {
+      "driveFileId": "1ePuEP2c27053UU3Tm77RaYl1aFEx5tUM",
+      "fileName": "093F5EF4-10C6-4B44-A50F-39E58F766087.mp4",
+      "city": "dallas",
+      "caption": "the kitchen in this one made me stop mid-tour 😮‍💨\n\nnew construction like this doesn't sit long in Dallas / DFW\n\n✨ everyday living hits\n• brand new build with modern finishes and a smart open layout\n",
+      "voiceover": false,
+      "platforms": [],
+      "timestamp": "2026-12-10T07:11:07.082Z",
+      "success": true,
+      "slot": "am",
+      "spoken_city": "Dallas / DFW",
+      "voiceover_reason": "source_has_speech",
+      "voiceover_note": "voiceover skipped: source has speech (40 words transcribed) — the person talking is the content",
+      "voiceover_transcript": "Today we're just minutes outside of Fort Worth, touring homes and neighborhoods which resort style amenities. We are so close guys to Chism Trail Parkway, making it really easy for you to get to ClearFork, TCU or downtown Fort Worth.",
+      "content_hash": "ffffe7e520fe0000:ffffe7e520fe0000:ffffe7e5207e0000:ffff077f09ce0701:ff1fff7173fe3c08",
+      "captions_burned": false,
+      "caption_scan": {
+        "detected": true,
+        "ocr_unavailable": false,
+        "text_frames": 8,
+        "novel_texts": 8
+      },
+      "freshness": "re_encoded",
+      "hook_plate": {
+        "burned": false,
+        "reason": "source already carries burned-in text — a plate over it is the caption-over-captions class",
+        "text": null,
+        "hold_seconds": 3
+      },
+      "generation": {
+        "engine": "variation-v1",
+        "hook_style": "pov",
+        "hook_style_source": "brief_exploit",
+        "excluded_style": "question",
+        "hook_plate_burned": false,
+        "caption_source": "fresh",
+        "caption_length_bucket": "short",
+        "caption_length_source": "brief_exploit",
+        "brief_generated_at": "2026-12-08T04:31:29.251Z",
+        "decision_hooks": 0,
+        "decision_file_at": null,
+        "topic": {
+          "price_overlay": false,
+          "community_kb": false,
+          "overlay_community": false
+        }
+      },
+      "metricool": "off",
+      "mainIgDelivery": "delivered",
+      "deliveryDriveLink": "https://drive.google.com/file/d/1TVrQYJWalrm7HAxGeFiGctvysPhho36Y/view"
     }
   ],
   "lastTemplateIndex": -1
