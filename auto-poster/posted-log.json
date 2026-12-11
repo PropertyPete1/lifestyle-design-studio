@@ -28045,6 +28045,57 @@
       "metricool": "off",
       "mainIgDelivery": "delivered",
       "deliveryDriveLink": "https://drive.google.com/file/d/1TVrQYJWalrm7HAxGeFiGctvysPhho36Y/view"
+    },
+    {
+      "driveFileId": "1AuihVLx-I7cVOgxdEUVAQe3vjlbLVGQ8",
+      "fileName": "4A52F0FB-D2D5-4776-8930-7CCF9F6F83F6.mp4",
+      "city": "san_antonio",
+      "caption": "the kitchen in this one made me stop mid-tour 😮‍💨\n\nnew construction like this doesn't sit long in San Antonio\n\n✨ everyday living hits\n• brand new build with modern finishes and a smart open layout\n•",
+      "voiceover": false,
+      "platforms": [],
+      "timestamp": "2026-12-11T08:45:09.043Z",
+      "success": true,
+      "slot": "am",
+      "spoken_city": "San Antonio",
+      "voiceover_reason": "source_has_speech",
+      "voiceover_note": "voiceover skipped: source has speech (33 words transcribed) — the person talking is the content",
+      "voiceover_transcript": "Don't think about you, it mean I could face Tranquilious Guarantement, oh My loneliness, love the room the second If you want it, something like a baby dream Have it said, didn't we?",
+      "content_hash": "ffffe300003effff:fcefc17dff071c20:ecdbffffe2630100:73b3dbfd81143c00:80c3c393c387cf1f",
+      "captions_burned": false,
+      "caption_scan": {
+        "detected": true,
+        "ocr_unavailable": false,
+        "text_frames": 8,
+        "novel_texts": 8
+      },
+      "freshness": "re_encoded",
+      "hook_plate": {
+        "burned": false,
+        "reason": "source already carries burned-in text — a plate over it is the caption-over-captions class",
+        "text": null,
+        "hold_seconds": 3
+      },
+      "generation": {
+        "engine": "variation-v1",
+        "hook_style": "stat",
+        "hook_style_source": "brief_exploit",
+        "excluded_style": "pov",
+        "hook_plate_burned": false,
+        "caption_source": "fresh",
+        "caption_length_bucket": "long",
+        "caption_length_source": "brief_exploit",
+        "brief_generated_at": "2026-12-08T04:31:29.251Z",
+        "decision_hooks": 0,
+        "decision_file_at": null,
+        "topic": {
+          "price_overlay": false,
+          "community_kb": false,
+          "overlay_community": false
+        }
+      },
+      "metricool": "off",
+      "mainIgDelivery": "delivered",
+      "deliveryDriveLink": "https://drive.google.com/file/d/1oU2QIiHxV438SWuGrhxUAee3FXBq5rVX/view"
     }
   ],
   "lastTemplateIndex": -1
