@@ -80,11 +80,12 @@ on:
   workflow_dispatch:
     inputs:
       city:
-        description: 'City to post for (san_antonio, austin, dallas, trial_variant, carousel). A city that is not today''s market stands down at the cadence gate.'
+        description: 'City to post for (today, san_antonio, austin, dallas, trial_variant, carousel). "today" resolves the market exactly as the cron does. A city that is not today''s market stands down at the cadence gate.'
         required: true
         default: 'san_antonio'
         type: choice
         options:
+          - today
           - san_antonio
           - austin
           - dallas
@@ -142,7 +143,7 @@ jobs:
   # one sees the first one's log entry and stands down.
   post-daily:
     if: >-
-      (github.event_name == 'workflow_dispatch' && (github.event.inputs.city == 'san_antonio' || github.event.inputs.city == 'austin' || github.event.inputs.city == 'dallas'))
+      (github.event_name == 'workflow_dispatch' && (github.event.inputs.city == 'today' || github.event.inputs.city == 'san_antonio' || github.event.inputs.city == 'austin' || github.event.inputs.city == 'dallas'))
       || github.event.schedule == '45 17 * * *'
       || github.event.schedule == '15 18 * * *'
     runs-on: ubuntu-latest
@@ -182,8 +183,11 @@ jobs:
         # drive.js's token-refresh log line failed every scheduled run from
         # 2026-09-24. So the step filters too. tests/market-today.test.mjs runs
         # this block as written.
+        # city=today (a dispatch from the daily 1 PM check-in, 2026-12-06) takes
+        # the cron path: GitHub has been firing the 17:45 UTC cron 5-7 hours
+        # late, so the reel was landing after the check-in that posts it.
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ github.event.inputs.city }}" != "today" ]; then
             node scripts/market-today.mjs --city "${{ github.event.inputs.city }}" --slot "${{ github.event.inputs.slot || 'am' }}" | grep -E '^(city|label|slot|market_source)=' >> "$GITHUB_OUTPUT"
           else
             node scripts/market-today.mjs | grep -E '^(city|label|slot|market_source)=' >> "$GITHUB_OUTPUT"
@@ -283,8 +287,11 @@ jobs:
         run: npm install
       - name: Determine trial window
         id: window
+        # city=today (a dispatch from the daily 1 PM check-in, 2026-12-06) takes
+        # the cron path: GitHub has been firing the 17:45 UTC cron 5-7 hours
+        # late, so the reel was landing after the check-in that posts it.
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ github.event.inputs.city }}" != "today" ]; then
             echo "value=${{ github.event.inputs.slot || 'am' }}" >> $GITHUB_OUTPUT
           elif [ "${{ github.event.schedule }}" = "15 13 * * *" ]; then
             echo "value=am" >> $GITHUB_OUTPUT
