@@ -28147,6 +28147,57 @@
       "metricool": "off",
       "mainIgDelivery": "delivered",
       "deliveryDriveLink": "https://drive.google.com/file/d/1113go6vu5abXEnWmmemAl1u661670Qlk/view"
+    },
+    {
+      "driveFileId": "1Dk8-gIkwd8rt7We5XN_oVNlgNYubtGf1",
+      "fileName": "E3356B42-092A-49EB-93F0-0B685162C55A.mp4",
+      "city": "san_antonio",
+      "caption": "the kitchen in this one made me stop mid-tour 😮‍💨\n\nnew construction like this doesn't sit long in San Antonio\n\n✨ everyday living hits\n• brand new build with modern finishes and a smart open layout\n•",
+      "voiceover": false,
+      "platforms": [],
+      "timestamp": "2026-12-14T07:16:22.951Z",
+      "success": true,
+      "slot": "am",
+      "spoken_city": "San Antonio",
+      "voiceover_reason": "source_has_speech",
+      "voiceover_note": "voiceover skipped: source has speech (33 words transcribed) — the person talking is the content",
+      "voiceover_transcript": "Simply try and make it and hear something hanging out by In a cooler Ferriccada episode Welcome to Miracle Go out at the Beimruktur And you are getting a hit to get positively",
+      "content_hash": "ffffff87003e0000:f8fffdfffcb0b000:1f0f0ffb3e2f070f:e4c1c3fc1dcf4420:a136e0f07ee0f84e",
+      "captions_burned": false,
+      "caption_scan": {
+        "detected": true,
+        "ocr_unavailable": false,
+        "text_frames": 8,
+        "novel_texts": 8
+      },
+      "freshness": "re_encoded",
+      "hook_plate": {
+        "burned": false,
+        "reason": "source already carries burned-in text — a plate over it is the caption-over-captions class",
+        "text": null,
+        "hold_seconds": 3
+      },
+      "generation": {
+        "engine": "variation-v1",
+        "hook_style": "pov",
+        "hook_style_source": "brief_explore",
+        "excluded_style": "pattern_interrupt",
+        "hook_plate_burned": false,
+        "caption_source": "fresh",
+        "caption_length_bucket": "short",
+        "caption_length_source": "brief_explore",
+        "brief_generated_at": "2026-12-08T04:31:29.251Z",
+        "decision_hooks": 0,
+        "decision_file_at": null,
+        "topic": {
+          "price_overlay": false,
+          "community_kb": false,
+          "overlay_community": false
+        }
+      },
+      "metricool": "off",
+      "mainIgDelivery": "delivered",
+      "deliveryDriveLink": "https://drive.google.com/file/d/1MbaPWzSB8dPk9z3a2KUz6TxM4GfuyEOD/view"
     }
   ],
   "lastTemplateIndex": -1
