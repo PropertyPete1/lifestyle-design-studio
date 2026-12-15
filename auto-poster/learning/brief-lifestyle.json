@@ -1,84 +1,78 @@
 {
   "brand": "lifestyle",
   "engine": "learn-v1",
-  "generated_at": "2026-12-08T04:31:29.251Z",
+  "generated_at": "2026-12-15T12:06:42.166Z",
   "window_days": 28,
   "sample": {
-    "posts_scored": 17,
-    "posts_scored_all_media": 17,
-    "posts_unjoined": 4,
-    "analytics_rows_joined": 34,
-    "analytics_rows_unattributed": 716,
+    "posts_scored": 10,
+    "posts_scored_all_media": 10,
+    "posts_unjoined": 12,
+    "analytics_rows_joined": 20,
+    "analytics_rows_unattributed": 730,
     "provenance": {
-      "tagged": 17,
+      "tagged": 10,
       "inferred": 0
     }
   },
   "hook_styles": {
-    "bold_claim": {
-      "n": 4,
-      "score": 147,
-      "median": 144,
-      "verdict": "mid"
-    },
     "stat": {
-      "n": 4,
-      "score": 95,
-      "median": 106,
-      "verdict": "mid"
+      "n": 3,
+      "score": 91,
+      "median": 108,
+      "verdict": "winner"
     },
     "question": {
-      "n": 3,
-      "score": 150,
-      "median": 110,
-      "verdict": "mid"
-    },
-    "pattern_interrupt": {
-      "n": 1,
-      "score": 198,
-      "median": 198,
-      "verdict": "insufficient_sample"
-    },
-    "story_open": {
       "n": 2,
-      "score": 178,
-      "median": 178,
+      "score": 174,
+      "median": 174,
       "verdict": "insufficient_sample"
     },
     "pov": {
-      "n": 3,
-      "score": 336,
-      "median": 389,
-      "verdict": "winner"
+      "n": 2,
+      "score": 255,
+      "median": 255,
+      "verdict": "insufficient_sample"
+    },
+    "bold_claim": {
+      "n": 2,
+      "score": 150,
+      "median": 150,
+      "verdict": "insufficient_sample"
+    },
+    "story_open": {
+      "n": 1,
+      "score": 143,
+      "median": 143,
+      "verdict": "insufficient_sample"
     }
   },
   "caption_lengths": {
-    "medium": {
-      "n": 5,
-      "score": 199,
-      "median": 150,
-      "verdict": "mid"
-    },
     "long": {
-      "n": 6,
-      "score": 119,
+      "n": 4,
+      "score": 99,
       "median": 112,
-      "verdict": "mid"
+      "verdict": "winner"
+    },
+    "medium": {
+      "n": 2,
+      "score": 255,
+      "median": 255,
+      "verdict": "insufficient_sample"
     },
     "short": {
-      "n": 3,
-      "score": 260,
+      "n": 1,
+      "score": 180,
       "median": 180,
-      "verdict": "winner"
+      "verdict": "insufficient_sample"
     }
   },
   "posting_slots": {
     "analyzed_only": true,
     "table": {
       "am": {
-        "n": 17,
-        "score": 175,
-        "median": 138,
+        "n": 10,
+        "score": 157,
+        "median": 120,
         "verdict": "winner"
       }
     }
@@ -86,23 +80,23 @@
   "cities": {
     "analyzed_only": true,
     "table": {
-      "dallas": {
-        "n": 5,
-        "score": 204,
-        "median": 150,
-        "verdict": "winner"
-      },
       "san_antonio": {
-        "n": 6,
-        "score": 130,
+        "n": 4,
+        "score": 115,
         "median": 114,
         "verdict": "mid"
       },
       "austin": {
-        "n": 6,
-        "score": 197,
+        "n": 4,
+        "score": 145,
         "median": 116,
-        "verdict": "mid"
+        "verdict": "winner"
+      },
+      "dallas": {
+        "n": 2,
+        "score": 266,
+        "median": 266,
+        "verdict": "insufficient_sample"
       }
     }
   },
@@ -110,24 +104,14 @@
     "analyzed_only": true,
     "table": {
       "no_plate": {
-        "n": 17,
-        "score": 175,
-        "median": 138,
+        "n": 10,
+        "score": 157,
+        "median": 120,
         "verdict": "winner"
       }
     }
   },
   "top_hooks": [
-    {
-      "hook": "POV: you just walked into your first brand new home and everything is exactly how you imagined it.",
-      "hook_style": "pov",
-      "provenance": "tagged",
-      "score": 498,
-      "score_basis": "instagram_median",
-      "ig_views_median": 537,
-      "city": "austin",
-      "posted": "2026-11-15T17:05:46.003Z"
-    },
     {
       "hook": "POV: you just walked into your first brand new home and everything is exactly how you imagined it.",
       "hook_style": "pov",
@@ -149,24 +133,34 @@
       "posted": "2026-11-27T17:06:15.943Z"
     },
     {
-      "hook": "the kind of space that makes you forget you're house hunting and start imagining your actual life here",
-      "hook_style": "story_open",
+      "hook": "I've never seen finishes like this at $339,990 in San Antonio new construction.",
+      "hook_style": "bold_claim",
       "provenance": "tagged",
-      "score": 213,
+      "score": 180,
       "score_basis": "instagram_median",
-      "ig_views_median": 216,
+      "ig_views_median": 191,
       "city": "san_antonio",
-      "posted": "2026-11-14T16:04:57.121Z"
+      "posted": "2026-11-23T16:07:33.093Z"
     },
     {
-      "hook": "Stop scrolling. Look at this ceiling.",
-      "hook_style": "pattern_interrupt",
+      "hook": "brand new homes starting around $295K and the monthly payment actually makes sense 🔥",
+      "hook_style": "story_open",
       "provenance": "tagged",
-      "score": 198,
+      "score": 143,
       "score_basis": "instagram_median",
-      "ig_views_median": 214,
+      "ig_views_median": 160,
       "city": "dallas",
-      "posted": "2026-11-13T22:58:29.678Z"
+      "posted": "2026-11-22T22:52:51.369Z"
+    },
+    {
+      "hook": "POV: you just walked into your first brand new home and everything feels exactly right.",
+      "hook_style": "pov",
+      "provenance": "tagged",
+      "score": 121,
+      "score_basis": "instagram_median",
+      "ig_views_median": 143,
+      "city": "san_antonio",
+      "posted": "2026-11-20T16:07:11.405Z"
     }
   ],
   "kill_list": [],
@@ -207,8 +201,8 @@
     }
   ],
   "caveats": [
-    "17 posts scored over the last 28 days; values with fewer than 3 posts are marked insufficient_sample and never ranked or killed.",
-    "4 posted reels had no matching analytics rows (usually: posted within the last day, before metrics exist). They are excluded, not zeroed.",
+    "10 posts scored over the last 28 days; values with fewer than 3 posts are marked insufficient_sample and never ranked or killed.",
+    "12 posted reels had no matching analytics rows (usually: posted within the last day, before metrics exist). They are excluded, not zeroed.",
     "Posting slots are set by the cron, not chosen per post — the slot table is analysis, not a controlled experiment.",
     "Scores are not comparable across platforms; the headline score is the median across the brand's Instagram accounts."
   ]
