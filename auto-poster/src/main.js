@@ -36,7 +36,7 @@ import { deliverToOwner } from "./delivery.js";
 import { runWeeklyAnalytics, loadWeights } from "./analytics.js";
 import { planVariation } from "./variation.js";
 import { burnHookPlate, plateTextFromCaption } from "./reel-hook-burn.js";
-import { loadLog, saveLog, hasRecentPost, hasRecentLinkedinPost, recordPost, getRecentlyPostedIds, getRecentlyPostedFileNames, getRecentlyPostedIdsAllCities, getRecentlyPostedFileNamesAllCities, loadBlocklist, blocklistVideo, isBlocklisted, loadSkipList, getSkippedDriveIds, getEverPostedIds, getEverPostedFileNames } from "./state.js";
+import { loadLog, saveLog, hasRecentPost, hasRecentLinkedinPost, recordPost, getRecentlyPostedIds, getRecentlyPostedFileNames, getRecentlyPostedIdsAllCities, getRecentlyPostedFileNamesAllCities, getWornOutFootage, loadBlocklist, blocklistVideo, isBlocklisted, loadSkipList, getSkippedDriveIds, getEverPostedIds, getEverPostedFileNames } from "./state.js";
 import { recordPublish, recordPublishVerification } from "./publish-manifest.js";
 import { mirrorToDrive } from "./manifest-mirror.js";
 import { applyPromoteAhead } from "./promote-ahead.js";
@@ -516,6 +516,8 @@ async function main() {
   // so a video already posted under a different city is still a duplicate.
   const recentIdsAnyCity = getRecentlyPostedIdsAllCities(log, 30);
   const recentFileNamesAnyCity = getRecentlyPostedFileNamesAllCities(log, 30);
+  // Repost rule: footage already posted 3+ times has stopped performing.
+  const wornOut = getWornOutFootage(log);
   console.log(`[Step 3] ${recentLogIds.size} videos in posted-log from last 30 days for ${CITY} (${recentFileNames.size} unique fileNames)`);
   console.log(`[Step 3] ${recentIdsAnyCity.size} videos posted across ALL cities in last 30 days (${recentFileNamesAnyCity.size} unique fileNames)`);
 
@@ -583,6 +585,12 @@ async function main() {
     }
     if (recentFileNamesAnyCity.has(video.name)) {
       blocked.push({ video, reason: "posted-log (same fileName posted under another city within 30d)" });
+      continue;
+    }
+
+    // Repost rule: never send out footage that has already been posted 3+ times
+    if (wornOut.ids.has(video.id) || wornOut.fileNames.has(video.name)) {
+      blocked.push({ video, reason: "worn out (posted 3+ times already; repost rule)" });
       continue;
     }
 
