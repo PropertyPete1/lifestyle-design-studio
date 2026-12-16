@@ -238,6 +238,31 @@ export function getRecentlyPostedIdsAllCities(log, days = 30) {
 }
 
 /**
+ * Footage that has already gone out MAX_PRIOR_POSTS times or more.
+ *
+ * Peter's repost rule (Dec 13 2026): only repost tours that performed well
+ * before; a tour posted many times that stopped performing must not go out
+ * again. The log carries no view counts, so a footage's post count is the
+ * guard: by the third successful post the reach has dropped (Leander and San
+ * Antonio tours, Dec 15: TikTok views fell to 128 and 187 on later posts).
+ * Counted across every city, because every city posts to the same accounts.
+ * Returns { ids, fileNames } of worn-out footage.
+ */
+export const MAX_PRIOR_POSTS = 3;
+export function getWornOutFootage(log, maxPosts = MAX_PRIOR_POSTS) {
+  const byId = new Map();
+  const byName = new Map();
+  for (const p of validPosts(log)) {
+    if (p.success === false) continue;
+    if (p.brand && p.brand !== "realty") continue;
+    if (p.driveFileId) byId.set(p.driveFileId, (byId.get(p.driveFileId) || 0) + 1);
+    if (p.fileName) byName.set(p.fileName, (byName.get(p.fileName) || 0) + 1);
+  }
+  const worn = m => new Set([...m].filter(([, n]) => n >= maxPosts).map(([k]) => k));
+  return { ids: worn(byId), fileNames: worn(byName) };
+}
+
+/**
  * Get all fileNames posted in the last N days across EVERY city.
  * Catches the same video re-uploaded under a new driveFileId in a different
  * city folder. See getRecentlyPostedIdsAllCities for why city scope is unsafe.
