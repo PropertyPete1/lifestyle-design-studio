@@ -28365,6 +28365,58 @@
       "metricool": "off",
       "mainIgDelivery": "delivered",
       "deliveryDriveLink": "https://drive.google.com/file/d/1ZT07nF0OhHFmThsvamBEr5sXXd9FVGq_/view"
+    },
+    {
+      "driveFileId": "1jEUxHWWJV8CTJVzZ2Lb81Zo0XDqoFzz_",
+      "fileName": "61757A2C-6A0C-4414-8FB3-ED97F77B39D7.mp4",
+      "city": "austin",
+      "caption": "the kitchen in this one made me stop mid-tour 😮‍💨\n\nnew construction like this doesn't sit long in Austin\n\n✨ everyday living hits\n• brand new build with modern finishes and a smart open layout\n• huge",
+      "voiceover": false,
+      "platforms": [],
+      "timestamp": "2026-12-18T17:07:38.906Z",
+      "success": true,
+      "slot": "am",
+      "spoken_city": "Austin",
+      "voiceover_reason": "source_has_speech",
+      "voiceover_note": "voiceover skipped: source has speech (68 words transcribed) — the person talking is the content",
+      "voiceover_transcript": "I want to be with you in the night time I want to feel your touch, I want to skin I want to feel your arms, try to round me I want to feel scared to let you in Wherever you are, you're a lightning gun I want to feel your touch, I want to feel your arms I want to feel your arms, try to round me",
+      "content_hash": "03c1ffff8000f0f0:dcc0f8febca61938:8f8787070fffe000:d7f9e1f7c2ca6000:ffffffab00001900",
+      "captions_burned": false,
+      "caption_scan": {
+        "detected": true,
+        "ocr_unavailable": false,
+        "text_frames": 7,
+        "novel_texts": 7
+      },
+      "freshness": "re_encoded",
+      "hook_plate": {
+        "burned": false,
+        "reason": "source already carries burned-in text — a plate over it is the caption-over-captions class",
+        "text": null,
+        "hold_seconds": 3
+      },
+      "generation": {
+        "engine": "variation-v1",
+        "hook_style": "pov",
+        "hook_style_source": "brief_explore",
+        "excluded_style": "stat",
+        "hook_plate_burned": false,
+        "caption_source": "fresh",
+        "caption_length_bucket": "short",
+        "caption_length_source": "brief_explore",
+        "brief_generated_at": "2026-12-15T12:06:42.166Z",
+        "decision_hooks": 0,
+        "decision_file_at": null,
+        "original_refused": "bot_authored",
+        "topic": {
+          "price_overlay": false,
+          "community_kb": false,
+          "overlay_community": false
+        }
+      },
+      "metricool": "off",
+      "mainIgDelivery": "delivered",
+      "deliveryDriveLink": "https://drive.google.com/file/d/1QWd9xyuYjp9K_wb1SPWF5KB58RWRXBnW/view"
     }
   ],
   "lastTemplateIndex": -1
