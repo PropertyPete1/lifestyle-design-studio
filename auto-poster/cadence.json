@@ -104,14 +104,6 @@
   ],
   "holds": [
     {
-      "at": "2026-12-14T07:14:06.117Z",
-      "day": "2026-12-14",
-      "target": 1,
-      "proposed": null,
-      "reason": "no posts_per_day in the decision file",
-      "run_id": "49233213396"
-    },
-    {
       "at": "2026-12-14T17:03:04.297Z",
       "day": "2026-12-14",
       "target": 1,
@@ -502,6 +494,14 @@
       "proposed": null,
       "reason": "no posts_per_day in the decision file",
       "run_id": "50514569149"
+    },
+    {
+      "at": "2026-12-19T17:32:42.453Z",
+      "day": "2026-12-19",
+      "target": 1,
+      "proposed": null,
+      "reason": "no posts_per_day in the decision file",
+      "run_id": "50517629631"
     }
   ]
 }
