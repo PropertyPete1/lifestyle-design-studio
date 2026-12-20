@@ -28474,6 +28474,63 @@
       "metricool": "off",
       "mainIgDelivery": "delivered",
       "deliveryDriveLink": "https://drive.google.com/file/d/10BXEvo3Ylsly5sGxBCYxGfRqIUrg0EFW/view"
+    },
+    {
+      "driveFileId": "1n_DaBpZ1jUwD7WsV0zS4NEFWIWezVxIf",
+      "fileName": "009980FF-8910-458D-BFD5-0A077A9C7E96.mp4",
+      "city": "san_antonio",
+      "caption": "⭐️ Comment INFO and I’ll DM you everything you need to know or tap the link in bio to get started with us today ⭐️\n\n🌳 hill country vibes with wide 60 ft homesites and real space to breathe\n🏡 set ins",
+      "voiceover": true,
+      "platforms": [],
+      "timestamp": "2026-12-20T16:04:31.458Z",
+      "success": true,
+      "slot": "am",
+      "spoken_city": "San Antonio",
+      "voiceover_reason": "music_only_add_voiceover",
+      "voiceover_persona": "rapid_fire_hype",
+      "number_honesty": {
+        "checked": true,
+        "attempts": 1,
+        "violations": [],
+        "fallback_used": true
+      },
+      "content_hash": "cfdfffc70000fc00:ffffffff3f010000:f7fffffefd410000:9bebf5ff02c0f0e0:3800befffe1f0707",
+      "captions_burned": false,
+      "captions_skip_reason": "source_has_burned_captions",
+      "caption_scan": {
+        "detected": true,
+        "ocr_unavailable": false,
+        "text_frames": 8,
+        "novel_texts": 8
+      },
+      "freshness": "re_encoded",
+      "hook_plate": {
+        "burned": false,
+        "reason": "source already carries burned-in text — a plate over it is the caption-over-captions class",
+        "text": null,
+        "hold_seconds": 3
+      },
+      "generation": {
+        "engine": "variation-v1",
+        "hook_style": "bold_claim",
+        "hook_style_source": "brief_explore",
+        "excluded_style": "stat",
+        "hook_plate_burned": false,
+        "caption_source": "restructured",
+        "caption_length_bucket": null,
+        "caption_length_source": "restructured",
+        "brief_generated_at": "2026-12-15T12:06:42.166Z",
+        "decision_hooks": 0,
+        "decision_file_at": null,
+        "topic": {
+          "price_overlay": false,
+          "community_kb": false,
+          "overlay_community": false
+        }
+      },
+      "metricool": "off",
+      "mainIgDelivery": "delivered",
+      "deliveryDriveLink": "https://drive.google.com/file/d/1Y0-TOpQD24zFg6w6Dp_8XxCyCHJGEARn/view"
     }
   ],
   "lastTemplateIndex": -1
