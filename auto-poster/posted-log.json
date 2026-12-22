@@ -28588,6 +28588,64 @@
       "metricool": "off",
       "mainIgDelivery": "delivered",
       "deliveryDriveLink": "https://drive.google.com/file/d/1vjaeFpl_LkUNUeQ9Hq3Hu0GK_Bfg54i_/view"
+    },
+    {
+      "driveFileId": "1vow1Wc3VvaRTrQk4ewb8EpUGSOzGQjsh",
+      "fileName": "14B25850-D7B1-44BD-849A-F9D5701EE26D.mp4",
+      "city": "dallas",
+      "caption": "the kitchen in this one made me stop mid-tour 😮‍💨\n\nnew construction like this doesn't sit long in Dallas / DFW\n\n✨ everyday living hits\n• brand new build with modern finishes and a smart open layout\n",
+      "voiceover": true,
+      "platforms": [],
+      "timestamp": "2026-12-22T22:35:19.412Z",
+      "success": true,
+      "slot": "am",
+      "spoken_city": "Dallas / DFW",
+      "voiceover_reason": "music_only_add_voiceover",
+      "voiceover_transcript": "Thanks for watching!",
+      "voiceover_persona": "deadpan_comedian",
+      "number_honesty": {
+        "checked": true,
+        "attempts": 1,
+        "violations": [],
+        "fallback_used": true
+      },
+      "content_hash": "0ffffb0141ffc0f0:fffffffff0f00000:ffff7fffe1410000:7bfff9fb79191810:ffffb79792920000",
+      "captions_burned": false,
+      "captions_skip_reason": "source_has_burned_captions",
+      "caption_scan": {
+        "detected": true,
+        "ocr_unavailable": false,
+        "text_frames": 8,
+        "novel_texts": 8
+      },
+      "freshness": "error: spawnSync /bin/sh ETIMEDOUT",
+      "hook_plate": {
+        "burned": false,
+        "reason": "source already carries burned-in text — a plate over it is the caption-over-captions class",
+        "text": null,
+        "hold_seconds": 3
+      },
+      "generation": {
+        "engine": "variation-v1",
+        "hook_style": "bold_claim",
+        "hook_style_source": "brief_explore",
+        "excluded_style": "stat",
+        "hook_plate_burned": false,
+        "caption_source": "fresh",
+        "caption_length_bucket": "medium",
+        "caption_length_source": "brief_explore",
+        "brief_generated_at": "2026-12-21T22:41:07.407Z",
+        "decision_hooks": 0,
+        "decision_file_at": null,
+        "topic": {
+          "price_overlay": false,
+          "community_kb": false,
+          "overlay_community": false
+        }
+      },
+      "metricool": "off",
+      "mainIgDelivery": "delivered",
+      "deliveryDriveLink": "https://drive.google.com/file/d/1XwXSjIXO1j70GMoqz3G6K0cyAn_lmD3y/view"
     }
   ],
   "lastTemplateIndex": -1
