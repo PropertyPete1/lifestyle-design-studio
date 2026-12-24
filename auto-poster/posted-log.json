@@ -28697,6 +28697,63 @@
       "metricool": "off",
       "mainIgDelivery": "delivered",
       "deliveryDriveLink": "https://drive.google.com/file/d/1ndP7YmD7l8aD-oQgk6BREPImNjH4Xr8L/view"
+    },
+    {
+      "driveFileId": "1fS0AU7K1Ti84d5vnuWEYdgm243kXh3Ct",
+      "fileName": "D90C7C26-E63E-40FD-998C-179A141EC7AC.mp4",
+      "city": "austin",
+      "caption": "the kitchen in this one made me stop mid-tour 😮‍💨\n\nnew construction like this doesn't sit long in Austin\n\n✨ everyday living hits\n• brand new build with modern finishes and a smart open layout\n• huge",
+      "voiceover": true,
+      "platforms": [],
+      "timestamp": "2026-12-24T17:05:24.124Z",
+      "success": true,
+      "slot": "am",
+      "spoken_city": "Austin",
+      "voiceover_reason": "music_only_add_voiceover",
+      "voiceover_persona": "checklist_sprint",
+      "number_honesty": {
+        "checked": true,
+        "attempts": 1,
+        "violations": [],
+        "fallback_used": true
+      },
+      "content_hash": "78fcff80003effff:fdffbfb9b1170002:ffffffffe080c000:fffffffcf8f0e000:260000010737ffff",
+      "captions_burned": false,
+      "captions_skip_reason": "source_has_burned_captions",
+      "caption_scan": {
+        "detected": true,
+        "ocr_unavailable": false,
+        "text_frames": 8,
+        "novel_texts": 8
+      },
+      "freshness": "re_encoded",
+      "hook_plate": {
+        "burned": false,
+        "reason": "source already carries burned-in text — a plate over it is the caption-over-captions class",
+        "text": null,
+        "hold_seconds": 3
+      },
+      "generation": {
+        "engine": "variation-v1",
+        "hook_style": "bold_claim",
+        "hook_style_source": "brief_explore",
+        "excluded_style": "stat",
+        "hook_plate_burned": false,
+        "caption_source": "fresh",
+        "caption_length_bucket": "medium",
+        "caption_length_source": "brief_explore",
+        "brief_generated_at": "2026-12-21T22:41:07.407Z",
+        "decision_hooks": 0,
+        "decision_file_at": null,
+        "topic": {
+          "price_overlay": false,
+          "community_kb": false,
+          "overlay_community": false
+        }
+      },
+      "metricool": "off",
+      "mainIgDelivery": "delivered",
+      "deliveryDriveLink": "https://drive.google.com/file/d/1gebZFBcU9ZyakCcueSN9-OxQqD6lDaXl/view"
     }
   ],
   "lastTemplateIndex": -1
