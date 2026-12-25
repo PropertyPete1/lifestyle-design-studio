@@ -28754,6 +28754,57 @@
       "metricool": "off",
       "mainIgDelivery": "delivered",
       "deliveryDriveLink": "https://drive.google.com/file/d/1gebZFBcU9ZyakCcueSN9-OxQqD6lDaXl/view"
+    },
+    {
+      "driveFileId": "1aEBWjoDPE2Ucx0xXm1xMA8Cg7FhlzV55",
+      "fileName": "C756555D-A9E9-4061-8699-5A9BFC3180F8.mp4",
+      "city": "dallas",
+      "caption": "🏡 brand new home starting in the $295Ks with a resort pool amphitheater and a mile long trail right inside the community 🔥 and the payment actually makes sense 🧊\n\n⬆️ Fill out the link in bio to get",
+      "voiceover": false,
+      "platforms": [],
+      "timestamp": "2026-12-25T22:15:52.267Z",
+      "success": true,
+      "slot": "am",
+      "spoken_city": "Dallas / DFW",
+      "voiceover_reason": "source_has_speech",
+      "voiceover_note": "voiceover skipped: source has speech (33 words transcribed) — the person talking is the content",
+      "voiceover_transcript": "Peter, I know you thought you were coming to Dallas, but where are we? Dallas, forward. We are in Fort Worth Bay, and we've got an investor-friendly option here. Let's check it out.",
+      "content_hash": "c79d01e7f67f0980:00c0c8fcfce0e7cf:c79903e3f27f0900:fefefc08a2e0c3c0:03ffff9a763f0307",
+      "captions_burned": false,
+      "caption_scan": {
+        "detected": true,
+        "ocr_unavailable": false,
+        "text_frames": 8,
+        "novel_texts": 8
+      },
+      "freshness": "re_encoded",
+      "hook_plate": {
+        "burned": false,
+        "reason": "source already carries burned-in text — a plate over it is the caption-over-captions class",
+        "text": null,
+        "hold_seconds": 3
+      },
+      "generation": {
+        "engine": "variation-v1",
+        "hook_style": "pov",
+        "hook_style_source": "brief_explore",
+        "excluded_style": "bold_claim",
+        "hook_plate_burned": false,
+        "caption_source": "restructured",
+        "caption_length_bucket": null,
+        "caption_length_source": "restructured",
+        "brief_generated_at": "2026-12-21T22:41:07.407Z",
+        "decision_hooks": 0,
+        "decision_file_at": null,
+        "topic": {
+          "price_overlay": false,
+          "community_kb": false,
+          "overlay_community": false
+        }
+      },
+      "metricool": "off",
+      "mainIgDelivery": "delivered",
+      "deliveryDriveLink": "https://drive.google.com/file/d/1aw0u2wR9DT-46_f775SQxwucg9-s6n5s/view"
     }
   ],
   "lastTemplateIndex": -1
