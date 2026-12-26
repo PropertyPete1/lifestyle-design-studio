@@ -28805,6 +28805,57 @@
       "metricool": "off",
       "mainIgDelivery": "delivered",
       "deliveryDriveLink": "https://drive.google.com/file/d/1aw0u2wR9DT-46_f775SQxwucg9-s6n5s/view"
+    },
+    {
+      "driveFileId": "1L5ecuBAq8lX2yV879CUjOTuCMFLgux8t",
+      "fileName": "3D5F0A76-9651-4D71-9524-076313F3EE71.mp4",
+      "city": "san_antonio",
+      "caption": "the kitchen in this one made me stop mid-tour 😮‍💨\n\nnew construction like this doesn't sit long in San Antonio\n\n✨ everyday living hits\n• brand new build with modern finishes and a smart open layout\n•",
+      "voiceover": false,
+      "platforms": [],
+      "timestamp": "2026-12-26T16:06:08.694Z",
+      "success": true,
+      "slot": "am",
+      "spoken_city": "San Antonio",
+      "voiceover_reason": "source_has_speech",
+      "voiceover_note": "voiceover skipped: source has speech (17 words transcribed) — the person talking is the content",
+      "voiceover_transcript": "I said, oh come on baby turn the lights up I got a stop raking my car",
+      "content_hash": "00000636bfffffff:00001b222fff7fff:ffffff87071e1c00:ffffffffff010100:0fbfffef0f083878",
+      "captions_burned": false,
+      "caption_scan": {
+        "detected": true,
+        "ocr_unavailable": false,
+        "text_frames": 8,
+        "novel_texts": 8
+      },
+      "freshness": "re_encoded",
+      "hook_plate": {
+        "burned": false,
+        "reason": "source already carries burned-in text — a plate over it is the caption-over-captions class",
+        "text": null,
+        "hold_seconds": 3
+      },
+      "generation": {
+        "engine": "variation-v1",
+        "hook_style": "bold_claim",
+        "hook_style_source": "brief_explore",
+        "excluded_style": "pov",
+        "hook_plate_burned": false,
+        "caption_source": "fresh",
+        "caption_length_bucket": "short",
+        "caption_length_source": "brief_explore",
+        "brief_generated_at": "2026-12-21T22:41:07.407Z",
+        "decision_hooks": 0,
+        "decision_file_at": null,
+        "topic": {
+          "price_overlay": false,
+          "community_kb": false,
+          "overlay_community": false
+        }
+      },
+      "metricool": "off",
+      "mainIgDelivery": "delivered",
+      "deliveryDriveLink": "https://drive.google.com/file/d/18wtjCScywnOmsnbW7F34JPz1liL3OzVY/view"
     }
   ],
   "lastTemplateIndex": -1
