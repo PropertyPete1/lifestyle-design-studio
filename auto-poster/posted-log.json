@@ -28856,6 +28856,57 @@
       "metricool": "off",
       "mainIgDelivery": "delivered",
       "deliveryDriveLink": "https://drive.google.com/file/d/18wtjCScywnOmsnbW7F34JPz1liL3OzVY/view"
+    },
+    {
+      "driveFileId": "1dy8XR_o8UfM2ikHi9EUhhxEmkKj-uCAb",
+      "fileName": "3F37BDA3-B4C6-46EF-8ACB-6CC7908E5443.mp4",
+      "city": "austin",
+      "caption": "the kitchen in this one made me stop mid-tour 😮‍💨\n\nnew construction like this doesn't sit long in Austin\n\n✨ everyday living hits\n• brand new build with modern finishes and a smart open layout\n• huge",
+      "voiceover": false,
+      "platforms": [],
+      "timestamp": "2026-12-27T17:05:44.105Z",
+      "success": true,
+      "slot": "am",
+      "spoken_city": "Austin",
+      "voiceover_reason": "source_has_speech",
+      "voiceover_note": "voiceover skipped: source has speech (63 words transcribed) — the person talking is the content",
+      "voiceover_transcript": "Are you looking for luxury at an affordable price? Today we're out at this amazing community just north of Slugerville. Quick payment math. The price is starting at $470,000. We're using 3.5% down which is $16,450. The rates for 0.99, 30 year fixed. Texas is our $8,000 a year. Insurance is $1,200 a year. PMI is 0.5%. Estimated payment is $3,362 a month.",
+      "content_hash": "fcfec30110f27bfc:fcfec30010f27b7c:ffffff7f01c07078:ff3f3f3736070080:f3abfffd000f0e98",
+      "captions_burned": false,
+      "caption_scan": {
+        "detected": true,
+        "ocr_unavailable": false,
+        "text_frames": 8,
+        "novel_texts": 8
+      },
+      "freshness": "re_encoded",
+      "hook_plate": {
+        "burned": false,
+        "reason": "source already carries burned-in text — a plate over it is the caption-over-captions class",
+        "text": null,
+        "hold_seconds": 3
+      },
+      "generation": {
+        "engine": "variation-v1",
+        "hook_style": "story_open",
+        "hook_style_source": "brief_explore",
+        "excluded_style": "bold_claim",
+        "hook_plate_burned": false,
+        "caption_source": "fresh",
+        "caption_length_bucket": "medium",
+        "caption_length_source": "brief_explore",
+        "brief_generated_at": "2026-12-21T22:41:07.407Z",
+        "decision_hooks": 0,
+        "decision_file_at": null,
+        "topic": {
+          "price_overlay": false,
+          "community_kb": false,
+          "overlay_community": false
+        }
+      },
+      "metricool": "off",
+      "mainIgDelivery": "delivered",
+      "deliveryDriveLink": "https://drive.google.com/file/d/1msy58UnOssC3_KgRQanaDCkIVZijOu1J/view"
     }
   ],
   "lastTemplateIndex": -1
