@@ -28959,6 +28959,57 @@
       "metricool": "off",
       "mainIgDelivery": "delivered",
       "deliveryDriveLink": "https://drive.google.com/file/d/1iKEu8fgTaYvhQz5E_kObqGmxH9Nrqr-j/view"
+    },
+    {
+      "driveFileId": "19imODcsbuOvx8EufDTlXSw024peR1PIq",
+      "fileName": "11E5D83D-74AE-4335-BD92-7D5B99BC674C.mp4",
+      "city": "san_antonio",
+      "caption": "the kitchen in this one made me stop mid-tour 😮‍💨\n\nnew construction like this doesn't sit long in San Antonio\n\n✨ everyday living hits\n• brand new build with modern finishes and a smart open layout\n•",
+      "voiceover": false,
+      "platforms": [],
+      "timestamp": "2026-12-29T16:08:13.680Z",
+      "success": true,
+      "slot": "am",
+      "spoken_city": "San Antonio",
+      "voiceover_reason": "source_has_speech",
+      "voiceover_note": "voiceover skipped: source has speech (51 words transcribed) — the person talking is the content",
+      "voiceover_transcript": "para furuocurre también ¡Oh, me llame de la gente de la vezan ya! ¡Yé! ¡Y tú, vaya a ser! ¡Pero, perdé! ¡Paya a ser! ¡Pero, perdé! Lo que pasó, ¿qué pasó? Quien tre tu y yo no quien pasó, ¿qué pasó? Quien tre tu y yo no quien pasó, ¿qué pasó?",
+      "content_hash": "ffff3900003f3f3f:ffff070d000c1fff:ff250000ffffff00:ffffff7ffcc00000:809fffdfdf898000",
+      "captions_burned": false,
+      "caption_scan": {
+        "detected": true,
+        "ocr_unavailable": false,
+        "text_frames": 8,
+        "novel_texts": 8
+      },
+      "freshness": "re_encoded",
+      "hook_plate": {
+        "burned": false,
+        "reason": "source already carries burned-in text — a plate over it is the caption-over-captions class",
+        "text": null,
+        "hold_seconds": 3
+      },
+      "generation": {
+        "engine": "variation-v1",
+        "hook_style": "stat",
+        "hook_style_source": "brief_explore",
+        "excluded_style": "pattern_interrupt",
+        "hook_plate_burned": false,
+        "caption_source": "fresh",
+        "caption_length_bucket": "medium",
+        "caption_length_source": "brief_explore",
+        "brief_generated_at": "2026-12-29T00:15:09.854Z",
+        "decision_hooks": 0,
+        "decision_file_at": null,
+        "topic": {
+          "price_overlay": false,
+          "community_kb": false,
+          "overlay_community": false
+        }
+      },
+      "metricool": "off",
+      "mainIgDelivery": "delivered",
+      "deliveryDriveLink": "https://drive.google.com/file/d/1RgUoROL9eEnFaV_WSkYwG7wP9Sibcknt/view"
     }
   ],
   "lastTemplateIndex": -1
