@@ -29068,6 +29068,57 @@
       "metricool": "off",
       "mainIgDelivery": "delivered",
       "deliveryDriveLink": "https://drive.google.com/file/d/1j51Yia008cX9X904k_dfwxKasNyRCK9w/view"
+    },
+    {
+      "driveFileId": "16Q3ZqfPwCTL3D_k7sZ90DyLa1gnXbhjc",
+      "fileName": "812B92A0-8471-4BAA-A55F-02732C4C6198.mp4",
+      "city": "dallas",
+      "caption": "the kitchen in this one made me stop mid-tour 😮‍💨\n\nnew construction like this doesn't sit long in Dallas / DFW\n\n✨ everyday living hits\n• brand new build with modern finishes and a smart open layout\n",
+      "voiceover": false,
+      "platforms": [],
+      "timestamp": "2026-12-31T22:55:11.927Z",
+      "success": true,
+      "slot": "am",
+      "spoken_city": "Dallas / DFW",
+      "voiceover_reason": "source_has_speech",
+      "voiceover_note": "voiceover skipped: source has speech (32 words transcribed) — the person talking is the content",
+      "voiceover_transcript": "No one told us what we have for Long ago, no chillin' us, he got it wrong Poverty years are we know, so hustling years are we know Forgive his varship's love",
+      "content_hash": "f8fee30000ff0f0f:fffdff9f86040000:ffbfffdecf810100:ffffff3f99fb0000:3fbfbf0f0f007800",
+      "captions_burned": false,
+      "caption_scan": {
+        "detected": true,
+        "ocr_unavailable": false,
+        "text_frames": 5,
+        "novel_texts": 5
+      },
+      "freshness": "re_encoded",
+      "hook_plate": {
+        "burned": false,
+        "reason": "source already carries burned-in text — a plate over it is the caption-over-captions class",
+        "text": null,
+        "hold_seconds": 3
+      },
+      "generation": {
+        "engine": "variation-v1",
+        "hook_style": "pattern_interrupt",
+        "hook_style_source": "brief_explore",
+        "excluded_style": "pov",
+        "hook_plate_burned": false,
+        "caption_source": "fresh",
+        "caption_length_bucket": "short",
+        "caption_length_source": "brief_explore",
+        "brief_generated_at": "2026-12-29T00:15:09.854Z",
+        "decision_hooks": 0,
+        "decision_file_at": null,
+        "topic": {
+          "price_overlay": false,
+          "community_kb": false,
+          "overlay_community": false
+        }
+      },
+      "metricool": "off",
+      "mainIgDelivery": "delivered",
+      "deliveryDriveLink": "https://drive.google.com/file/d/1Zjl_7rNPy6JOJifFhoqTO-pSzdpn0tah/view"
     }
   ],
   "lastTemplateIndex": -1
